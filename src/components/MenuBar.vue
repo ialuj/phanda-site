@@ -78,7 +78,7 @@
           <!-- Redes Sociais -->
           <li class="nav-item d-flex align-items-center ms-3">
             <a
-              href="https://www.linkedin.com"
+              href="https://www.linkedin.com/company/phanda-tech-solutions"
               target="_blank"
               class="nav-link text-light"
               ><i class="fab fa-linkedin"></i
