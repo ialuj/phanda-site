@@ -264,7 +264,7 @@ const messages = {
       ceoBio1:
         "Engenheiro de Software especializado em desenvolvimento backend e integração de sistemas, com sólida experiência em Java, Spring Boot, Micronaut, Angular e Vue. Possui forte expertise no desenho de APIs RESTful, integrações de sistemas e arquiteturas escaláveis.",
       ceoBio2:
-        "Com passagem por organizações como CEDSIF, C-SAUDE, Friends In Global Health e Atende Certo, lidera a Phanda Tech Solutions com o compromisso de entregar soluções que geram impacto real para os utilizadores finais — com forte foco em usabilidade, desempenho e experiência do utilizador.",
+        "Com experiência em finanças públicas, ação social, saúde e seguros, lidera a Phanda Tech Solutions com o compromisso de entregar soluções que geram impacto real para os utilizadores finais — com forte foco em usabilidade, desempenho e experiência do utilizador.",
       teamEyebrow: "Equipa",
       teamTitle: "Quem constrói a Phanda",
       teamSubtitle:
@@ -651,7 +651,7 @@ const messages = {
       ceoBio1:
         "Software Engineer specialized in backend development and systems integration, with solid experience in Java, Spring Boot, Micronaut, Angular and Vue. Strong expertise in designing RESTful APIs, system integrations and scalable architectures.",
       ceoBio2:
-        "With experience at organizations such as CEDSIF, C-SAUDE, Friends In Global Health and Atende Certo, he leads Phanda Tech Solutions with a commitment to delivering solutions that generate real impact for end users — with a strong focus on usability, performance and user experience.",
+        "With experience in public finance, social action, healthcare and insurance, he leads Phanda Tech Solutions with a commitment to delivering solutions that generate real impact for end users — with a strong focus on usability, performance and user experience.",
       teamEyebrow: "Team",
       teamTitle: "Who builds Phanda",
       teamSubtitle:
@@ -1041,7 +1041,7 @@ const messages = {
       ceoBio1:
         "Ingeniero de Software especializado en desarrollo backend e integración de sistemas, con sólida experiencia en Java, Spring Boot, Micronaut, Angular y Vue. Fuerte experiencia en el diseño de APIs RESTful, integraciones de sistemas y arquitecturas escalables.",
       ceoBio2:
-        "Con experiencia en organizaciones como CEDSIF, C-SAUDE, Friends In Global Health y Atende Certo, lidera Phanda Tech Solutions con el compromiso de entregar soluciones que generan impacto real para los usuarios finales — con un fuerte enfoque en usabilidad, rendimiento y experiencia del usuario.",
+        "Con experiencia en finanzas públicas, acción social, salud y seguros, lidera Phanda Tech Solutions con el compromiso de entregar soluciones que generan impacto real para los usuarios finales — con un fuerte enfoque en usabilidad, rendimiento y experiencia del usuario.",
       teamEyebrow: "Equipo",
       teamTitle: "Quién construye Phanda",
       teamSubtitle:
@@ -1432,7 +1432,7 @@ const messages = {
       ceoBio1:
         "Ingénieur logiciel spécialisé dans le développement backend et l'intégration de systèmes, avec une solide expérience en Java, Spring Boot, Micronaut, Angular et Vue. Forte expertise dans la conception d'API RESTful, l'intégration de systèmes et les architectures évolutives.",
       ceoBio2:
-        "Fort d'une expérience au sein d'organisations telles que CEDSIF, C-SAUDE, Friends In Global Health et Atende Certo, il dirige Phanda Tech Solutions avec l'engagement de livrer des solutions qui génèrent un impact réel pour les utilisateurs finaux — avec un fort accent sur la facilité d'utilisation, la performance et l'expérience utilisateur.",
+        "Fort d'une expérience dans les finances publiques, l'action sociale, la santé et l'assurance, il dirige Phanda Tech Solutions avec l'engagement de livrer des solutions qui génèrent un impact réel pour les utilisateurs finaux — avec un fort accent sur la facilité d'utilisation, la performance et l'expérience utilisateur.",
       teamEyebrow: "Équipe",
       teamTitle: "Qui construit Phanda",
       teamSubtitle:
