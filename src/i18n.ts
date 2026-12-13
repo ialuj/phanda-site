@@ -19,7 +19,7 @@ const messages = {
     heroSectorsCta: "Explorar sectores",
     heroPortfolioCta: "Ver portfólio",
 
-    // ===== Sobre Nós =====
+    // ===== Sobre Nós (home) =====
     aboutUsEyebrow: "Quem somos",
     aboutUsTitle: "Sobre Nós",
     aboutUsMessage:
@@ -32,7 +32,7 @@ const messages = {
     aboutUsCard2: "Equipa dedicada",
     aboutUsCard3: "Crescimento real",
 
-    // ===== Serviços (capacidades técnicas) =====
+    // ===== Serviços =====
     servicesEyebrow: "Capacidades técnicas",
     serviceSectionTitle: "Nossos Serviços",
     servicesSubtitle:
@@ -143,7 +143,7 @@ const messages = {
       },
     },
 
-    // ===== Portfólio =====
+    // ===== Portfólio (home) =====
     portfolioEyebrow: "Portfólio",
     portfolioTitle: "Projetos que estão a transformar sectores",
     portfolioIntro:
@@ -210,13 +210,185 @@ const messages = {
     sendOptionLabel: "Enviar",
     sending: "A enviar...",
 
+    // ===== Info de Contacto =====
+    contactInfo: {
+      addressTitle: "Endereço",
+      address:
+        "Cidade de Maputo, Bairro de Zimpeto, Avenida de Moçambique, Número 565, R/C",
+      phoneTitle: "Telefone / WhatsApp",
+      hoursTitle: "Horário de Atendimento",
+      hours: "Seg–Sex: 8h–18h · Sábado: 8h–13h · Chat 24/7",
+    },
+
+    // ===== Incubação =====
+    incubation: {
+      text: "Incubação ONIT TechnoPlus · com o patrocínio da UNDP",
+    },
+
+    // ===== Parcerias =====
+    partnership: {
+      title: "Estamos abertos a parcerias",
+      description:
+        "Procuramos organizações e instituições que queiram modernizar os seus processos connosco. Vamos crescer juntos.",
+      cta: "Quero ser parceiro",
+    },
+
     // ===== Rodapé =====
     footerDescription:
       "Soluções tecnológicas que modernizam os sectores essenciais da economia.",
     footerLinksTitle: "Navegação",
     footerServicesTitle: "Sectores",
     footerContactTitle: "Contacto",
+    footerPrivacy: "Política de Privacidade",
+    footerTerms: "Termos de Uso",
     copyRight: "Phanda Tech Solutions. Todos os direitos reservados.",
+
+    // ===== Página Sobre =====
+    aboutPage: {
+      eyebrow: "Sobre Nós",
+      title: "Quem somos",
+      subtitle:
+        "Uma equipa moçambicana focada em modernizar os sectores essenciais com tecnologia fiável, segura e usável.",
+      missionTitle: "Missão",
+      missionText:
+        "Simplificar processos e ampliar o acesso a serviços essenciais através de tecnologia com impacto real.",
+      visionTitle: "Visão",
+      visionText:
+        "Ser referência em Moçambique na modernização digital de organizações nos sectores essenciais.",
+      valuesTitle: "Valores",
+      valuesText:
+        "Fiabilidade, segurança, usabilidade e compromisso com resultados concretos para os nossos parceiros.",
+      ceoEyebrow: "Liderança",
+      ceoName: "José Julai Ritsure",
+      ceoRole: "CEO & Director Geral",
+      ceoBio1:
+        "Engenheiro de Software especializado em desenvolvimento backend e integração de sistemas, com sólida experiência em Java, Spring Boot, Micronaut, Angular e Vue. Possui forte expertise no desenho de APIs RESTful, integrações de sistemas e arquiteturas escaláveis.",
+      ceoBio2:
+        "Com passagem por organizações como CEDSIF, C-SAUDE, Friends In Global Health e Atende Certo, lidera a Phanda Tech Solutions com o compromisso de entregar soluções que geram impacto real para os utilizadores finais — com forte foco em usabilidade, desempenho e experiência do utilizador.",
+      teamEyebrow: "Equipa",
+      teamTitle: "Quem constrói a Phanda",
+      teamSubtitle:
+        "Uma equipa dedicada, apaixonada por inovação e comprometida com a excelência.",
+      teamMember1Name: "[Nome do Membro 1]",
+      teamMember1Role: "[Cargo]",
+      teamMember2Name: "[Nome do Membro 2]",
+      teamMember2Role: "[Cargo]",
+      teamMember3Name: "[Nome do Membro 3]",
+      teamMember3Role: "[Cargo]",
+    },
+
+    // ===== Página Portfólio (draft) =====
+    portfolioPage: {
+      eyebrow: "Portfólio",
+      title: "Projetos que estão a transformar sectores",
+      subtitle:
+        "Estamos a construir o nosso portfólio com projetos reais. Em breve, partilharemos aqui os primeiros casos.",
+      draftTitle: "Portfólio em construção",
+      draftText:
+        "Preferimos lançar casos de estudo quando os resultados forem reais e mensuráveis. Estamos a trabalhar lado a lado com organizações parceiras para garantir que cada solução entrega o impacto prometido. Em breve, este espaço será preenchido com histórias reais de transformação.",
+      ctaButton: "Quero ser parceiro piloto",
+      comingSoon: "Em breve",
+    },
+
+    // ===== FAQ =====
+    faqPage: {
+      eyebrow: "Perguntas Frequentes",
+      title: "Tem dúvidas? Nós respondemos.",
+      subtitle:
+        "Reunimos as perguntas mais comuns sobre os nossos serviços, prazos e formas de trabalho.",
+      ctaText: "Não encontrou a resposta que procurava?",
+      ctaButton: "Fale connosco",
+      q1: "Que serviços a Phanda Tech Solutions oferece?",
+      a1: "Oferecemos soluções digitais para organizações na Saúde, Educação, Indústria e Negócios — incluindo desenvolvimento web e mobile, sistemas à medida, consultoria em TI, infraestrutura de rede, hospedagem, formação em TIC e fornecimento de equipamentos.",
+      q2: "Trabalham apenas em Moçambique?",
+      a2: "A nossa base é em Moçambique, mas trabalhamos remotamente com clientes em qualquer localização.",
+      q3: "Quanto tempo demora um projeto?",
+      a3: "Depende da complexidade. Um site institucional pode demorar 2–4 semanas; uma plataforma sob medida pode demorar 2–6 meses. Após uma conversa inicial, apresentamos uma proposta com prazos concretos.",
+      q4: "Como funciona o processo de trabalho?",
+      a4: "Começamos com uma reunião de descoberta para entender o desafio, seguida de proposta técnica e comercial. Depois trabalhamos em ciclos curtos com entregas frequentes e validação contínua.",
+      q5: "Oferecem suporte após a entrega?",
+      a5: "Sim. Todos os projetos incluem um período de garantia e suporte. Temos também planos de manutenção contínua adaptados a cada cliente.",
+      q6: "Como posso pedir um orçamento?",
+      a6: "Basta preencher o formulário de contacto no site, enviar email para contato@phandatechsolutions.com ou falar connosco pelo WhatsApp +258 84 709 7334. Respondemos em menos de 24 horas úteis.",
+    },
+
+    // ===== Política de Privacidade =====
+    privacyPage: {
+      eyebrow: "Legal",
+      title: "Política de Privacidade",
+      lastUpdated: "Última atualização: Dezembro de 2025",
+      intro:
+        "A Phanda Tech Solutions valoriza a sua privacidade. Esta Política descreve como recolhemos, usamos, armazenamos e protegemos os seus dados pessoais, em conformidade com a Lei n.º 12/2019 (Lei da Proteção de Dados Pessoais de Moçambique) e o Regulamento Geral sobre a Proteção de Dados (RGPD) da União Europeia, quando aplicável.",
+      s1Title: "Responsável pelo Tratamento",
+      s1P1: "O responsável pelo tratamento dos seus dados é a Phanda Tech Solutions, com sede na Cidade de Maputo, Bairro de Zimpeto, Avenida de Moçambique, Número 565, R/C.",
+      s1P2: "Para questões relacionadas com privacidade, contacte-nos através de contato@phandatechsolutions.com.",
+      s2Title: "Dados que Recolhemos",
+      s2P1: "Recolhemos apenas os dados necessários para responder ao seu contacto e prestar os nossos serviços:",
+      s2L1: "Nome e endereço de email (através do formulário de contacto);",
+      s2L2: "Número de telefone (quando fornecido voluntariamente);",
+      s2L3: "Conteúdo da mensagem enviada;",
+      s2L4: "Dados técnicos de navegação (endereço IP, tipo de browser, páginas visitadas);",
+      s2L5: "Dados de utilização anónimos para melhoria do site.",
+      s3Title: "Finalidades do Tratamento",
+      s3P1: "Os seus dados são utilizados para: responder a pedidos de contacto; prestar serviços contratados; cumprir obrigações legais; e melhorar a experiência no site.",
+      s3P2: "Não utilizamos os seus dados para marketing sem o seu consentimento expresso.",
+      s4Title: "Fundamentos Legais",
+      s4P1: "O tratamento dos seus dados baseia-se em:",
+      s4L1: "Consentimento (para responder ao formulário de contacto);",
+      s4L2: "Execução de contrato (quando aplicável);",
+      s4L3: "Interesse legítimo (melhoria do site e segurança);",
+      s4L4: "Cumprimento de obrigação legal;",
+      s4L5: "Consentimento para comunicações de marketing.",
+      s5Title: "Partilha de Dados",
+      s5P1: "Não vendemos nem alugamos os seus dados. Podemos partilhar dados com prestadores de serviços técnicos (por exemplo, serviços de email e hospedagem) estritamente necessários à operação — sempre com garantias de confidencialidade.",
+      s5P2: "Quando exigido por lei, podemos divulgar dados às autoridades competentes.",
+      s6Title: "Os Seus Direitos",
+      s6P1: "Nos termos da lei moçambicana e do RGPD, tem direito a:",
+      s6L1: "Aceder aos seus dados pessoais;",
+      s6L2: "Solicitar a retificação ou eliminação dos dados;",
+      s6L3: "Opor-se ao tratamento ou solicitar a sua limitação;",
+      s6L4: "Solicitar a portabilidade dos dados e retirar o consentimento a qualquer momento.",
+      s7Title: "Segurança e Conservação",
+      s7P1: "Adotamos medidas técnicas e organizativas adequadas para proteger os seus dados contra acesso não autorizado, perda ou alteração. Conservamos os dados apenas pelo tempo necessário às finalidades descritas ou conforme exigido por lei.",
+      s8Title: "Alterações e Contacto",
+      s8P1: "Esta Política pode ser atualizada periodicamente. A data da última atualização está indicada no topo. Recomendamos a sua consulta regular.",
+      s8P2: "Para exercer os seus direitos ou esclarecer dúvidas, contacte-nos através de contato@phandatechsolutions.com.",
+      contactNote: "Para qualquer questão sobre esta Política, contacte-nos:",
+    },
+
+    // ===== Termos de Uso =====
+    termsPage: {
+      eyebrow: "Legal",
+      title: "Termos de Uso",
+      lastUpdated: "Última atualização: Dezembro de 2025",
+      intro:
+        "Bem-vindo ao site da Phanda Tech Solutions. Ao aceder e utilizar este site, aceita os presentes Termos de Uso. Se não concordar, pedimos que não utilize o site.",
+      s1Title: "Objeto",
+      s1P1: "Este site tem como objetivo apresentar a Phanda Tech Solutions, os seus serviços e sectores de atuação, e facilitar o contacto com potenciais clientes e parceiros.",
+      s1P2: "A utilização do site não estabelece qualquer relação contratual entre o utilizador e a Phanda Tech Solutions, salvo quando expressamente acordado.",
+      s2Title: "Propriedade Intelectual",
+      s2P1: "Todos os conteúdos do site (textos, imagens, logotipos, design, código) são propriedade da Phanda Tech Solutions ou dos seus licenciantes e estão protegidos pela legislação aplicável. É proibida a reprodução sem autorização prévia por escrito.",
+      s3Title: "Utilização Permitida",
+      s3P1: "O utilizador compromete-se a utilizar o site de forma lícita, não realizando ações que possam danificar, sobrecarregar ou comprometer o funcionamento do site ou a segurança de terceiros.",
+      s4Title: "Limitação de Responsabilidade",
+      s4P1: 'A Phanda Tech Solutions envida esforços para manter a informação atualizada e correta, mas não garante a ausência de erros ou omissões. O site é fornecido "tal como está".',
+      s4P2: "Não nos responsabilizamos por danos resultantes da utilização ou impossibilidade de utilização do site, salvo nos casos previstos na lei.",
+      s5Title: "Links para Terceiros",
+      s5P1: "O site pode conter links para sites de terceiros. Não controlamos esses sites e não nos responsabilizamos pelo seu conteúdo ou práticas de privacidade.",
+      s6Title: "Lei Aplicável e Foro",
+      s6P1: "Os presentes Termos são regidos pela lei moçambicana. Qualquer litígio será submetido aos tribunais competentes de Maputo, Moçambique.",
+      s7Title: "Alterações e Contacto",
+      s7P1: "Reservamo-nos o direito de alterar estes Termos a qualquer momento. A versão em vigor é sempre a publicada nesta página. Para questões, contacte-nos através de contato@phandatechsolutions.com.",
+      contactNote: "Para qualquer questão sobre estes Termos, contacte-nos:",
+    },
+
+    // ===== 404 =====
+    notFound: {
+      title: "Página não encontrada",
+      text: "A página que procura não existe ou foi movida. Mas não se preocupe — estamos aqui para ajudar.",
+      homeButton: "Voltar ao início",
+      faqButton: "Ver perguntas frequentes",
+    },
   },
 
   en: {
@@ -358,7 +530,7 @@ const messages = {
       },
     },
 
-    // ===== Portfolio =====
+    // ===== Portfolio (home) =====
     portfolioEyebrow: "Portfolio",
     portfolioTitle: "Projects already transforming sectors",
     portfolioIntro:
@@ -425,13 +597,185 @@ const messages = {
     sendOptionLabel: "Send",
     sending: "Sending...",
 
+    // ===== Contact Info =====
+    contactInfo: {
+      addressTitle: "Address",
+      address:
+        "Maputo City, Zimpeto Neighborhood, Avenida de Moçambique, Number 565, Ground Floor",
+      phoneTitle: "Phone / WhatsApp",
+      hoursTitle: "Business Hours",
+      hours: "Mon–Fri: 8am–6pm · Saturday: 8am–1pm · Chat 24/7",
+    },
+
+    // ===== Incubation =====
+    incubation: {
+      text: "ONIT TechnoPlus Incubation · sponsored by UNDP",
+    },
+
+    // ===== Partnership =====
+    partnership: {
+      title: "We are open to partnerships",
+      description:
+        "We are looking for organizations and institutions that want to modernize their processes with us. Let's grow together.",
+      cta: "Become a partner",
+    },
+
     // ===== Footer =====
     footerDescription:
       "Technology solutions that modernize the essential sectors of the economy.",
     footerLinksTitle: "Navigation",
     footerServicesTitle: "Sectors",
     footerContactTitle: "Contact",
+    footerPrivacy: "Privacy Policy",
+    footerTerms: "Terms of Use",
     copyRight: "Phanda Tech Solutions. All rights reserved.",
+
+    // ===== About Page =====
+    aboutPage: {
+      eyebrow: "About Us",
+      title: "Who we are",
+      subtitle:
+        "A Mozambican team focused on modernizing essential sectors with reliable, secure and usable technology.",
+      missionTitle: "Mission",
+      missionText:
+        "To simplify processes and expand access to essential services through technology with real impact.",
+      visionTitle: "Vision",
+      visionText:
+        "To be a reference in Mozambique for the digital modernization of organizations in essential sectors.",
+      valuesTitle: "Values",
+      valuesText:
+        "Reliability, security, usability and commitment to concrete results for our partners.",
+      ceoEyebrow: "Leadership",
+      ceoName: "José Julai Ritsure",
+      ceoRole: "CEO & General Director",
+      ceoBio1:
+        "Software Engineer specialized in backend development and systems integration, with solid experience in Java, Spring Boot, Micronaut, Angular and Vue. Strong expertise in designing RESTful APIs, system integrations and scalable architectures.",
+      ceoBio2:
+        "With experience at organizations such as CEDSIF, C-SAUDE, Friends In Global Health and Atende Certo, he leads Phanda Tech Solutions with a commitment to delivering solutions that generate real impact for end users — with a strong focus on usability, performance and user experience.",
+      teamEyebrow: "Team",
+      teamTitle: "Who builds Phanda",
+      teamSubtitle:
+        "A dedicated team, passionate about innovation and committed to excellence.",
+      teamMember1Name: "[Member Name 1]",
+      teamMember1Role: "[Role]",
+      teamMember2Name: "[Member Name 2]",
+      teamMember2Role: "[Role]",
+      teamMember3Name: "[Member Name 3]",
+      teamMember3Role: "[Role]",
+    },
+
+    // ===== Portfolio Page (draft) =====
+    portfolioPage: {
+      eyebrow: "Portfolio",
+      title: "Projects already transforming sectors",
+      subtitle:
+        "We are building our portfolio with real projects. Soon, we will share the first cases here.",
+      draftTitle: "Portfolio under construction",
+      draftText:
+        "We prefer to publish case studies when results are real and measurable. We are working side by side with partner organizations to ensure every solution delivers the promised impact. Soon, this space will be filled with real stories of transformation.",
+      ctaButton: "Become a pilot partner",
+      comingSoon: "Coming soon",
+    },
+
+    // ===== FAQ =====
+    faqPage: {
+      eyebrow: "Frequently Asked Questions",
+      title: "Got questions? We have answers.",
+      subtitle:
+        "We have gathered the most common questions about our services, timelines and ways of working.",
+      ctaText: "Didn't find the answer you were looking for?",
+      ctaButton: "Talk to us",
+      q1: "What services does Phanda Tech Solutions offer?",
+      a1: "We offer digital solutions for organizations in Health, Education, Industry and Business — including web and mobile development, custom systems, IT consulting, network infrastructure, hosting, ICT training and equipment supply.",
+      q2: "Do you only work in Mozambique?",
+      a2: "We are based in Maputo, but we work remotely with clients anywhere.",
+      q3: "How long does a project take?",
+      a3: "It depends on complexity. An institutional website can take 2–4 weeks; a custom platform can take 2–6 months. After an initial conversation, we present a proposal with concrete timelines.",
+      q4: "How does your work process work?",
+      a4: "We start with a discovery meeting to understand the challenge, followed by a technical and commercial proposal. Then we work in short cycles with frequent deliveries and continuous validation.",
+      q5: "Do you offer post-delivery support?",
+      a5: "Yes. All projects include a warranty and support period. We also have ongoing maintenance plans tailored to each client.",
+      q6: "How can I request a quote?",
+      a6: "Simply fill in the contact form on the website, send an email to contato@phandatechsolutions.com or talk to us on WhatsApp +258 84 709 7334. We respond within 24 business hours.",
+    },
+
+    // ===== Privacy Policy =====
+    privacyPage: {
+      eyebrow: "Legal",
+      title: "Privacy Policy",
+      lastUpdated: "Last updated: December 2025",
+      intro:
+        "Phanda Tech Solutions values your privacy. This Policy describes how we collect, use, store and protect your personal data, in compliance with Law No. 12/2019 (Mozambique's Personal Data Protection Law) and the European Union's General Data Protection Regulation (GDPR), where applicable.",
+      s1Title: "Data Controller",
+      s1P1: "The controller of your data is Phanda Tech Solutions, headquartered at Maputo City, Zimpeto Neighborhood, Avenida de Moçambique, Number 565, Ground Floor.",
+      s1P2: "For privacy-related questions, contact us at contato@phandatechsolutions.com.",
+      s2Title: "Data We Collect",
+      s2P1: "We collect only the data necessary to respond to your contact and provide our services:",
+      s2L1: "Name and email address (via the contact form);",
+      s2L2: "Phone number (when voluntarily provided);",
+      s2L3: "Content of the message sent;",
+      s2L4: "Technical browsing data (IP address, browser type, pages visited);",
+      s2L5: "Anonymous usage data to improve the website.",
+      s3Title: "Purposes of Processing",
+      s3P1: "Your data is used to: respond to contact requests; provide contracted services; comply with legal obligations; and improve the website experience.",
+      s3P2: "We do not use your data for marketing without your express consent.",
+      s4Title: "Legal Bases",
+      s4P1: "The processing of your data is based on:",
+      s4L1: "Consent (to respond to the contact form);",
+      s4L2: "Contract performance (where applicable);",
+      s4L3: "Legitimate interest (website improvement and security);",
+      s4L4: "Compliance with a legal obligation;",
+      s4L5: "Consent for marketing communications.",
+      s5Title: "Data Sharing",
+      s5P1: "We do not sell or rent your data. We may share data with technical service providers (e.g., email and hosting services) strictly necessary for operation — always with confidentiality guarantees.",
+      s5P2: "When required by law, we may disclose data to competent authorities.",
+      s6Title: "Your Rights",
+      s6P1: "Under Mozambican law and the GDPR, you have the right to:",
+      s6L1: "Access your personal data;",
+      s6L2: "Request rectification or deletion of data;",
+      s6L3: "Object to processing or request its restriction;",
+      s6L4: "Request data portability and withdraw consent at any time.",
+      s7Title: "Security and Retention",
+      s7P1: "We adopt appropriate technical and organizational measures to protect your data against unauthorized access, loss or alteration. We retain data only for as long as necessary for the purposes described or as required by law.",
+      s8Title: "Changes and Contact",
+      s8P1: "This Policy may be updated periodically. The date of the last update is indicated at the top. We recommend consulting it regularly.",
+      s8P2: "To exercise your rights or clarify doubts, contact us at contato@phandatechsolutions.com.",
+      contactNote: "For any questions about this Policy, contact us:",
+    },
+
+    // ===== Terms of Use =====
+    termsPage: {
+      eyebrow: "Legal",
+      title: "Terms of Use",
+      lastUpdated: "Last updated: December 2025",
+      intro:
+        "Welcome to the Phanda Tech Solutions website. By accessing and using this site, you accept these Terms of Use. If you do not agree, please do not use the site.",
+      s1Title: "Purpose",
+      s1P1: "This website aims to present Phanda Tech Solutions, its services and sectors of activity, and to facilitate contact with potential clients and partners.",
+      s1P2: "Use of the site does not establish any contractual relationship between the user and Phanda Tech Solutions, unless expressly agreed.",
+      s2Title: "Intellectual Property",
+      s2P1: "All content on the site (texts, images, logos, design, code) is the property of Phanda Tech Solutions or its licensors and is protected by applicable law. Reproduction without prior written authorization is prohibited.",
+      s3Title: "Permitted Use",
+      s3P1: "The user agrees to use the site lawfully, refraining from any actions that may damage, overload or compromise the operation of the site or the security of third parties.",
+      s4Title: "Limitation of Liability",
+      s4P1: 'Phanda Tech Solutions makes efforts to keep information updated and correct, but does not guarantee the absence of errors or omissions. The site is provided "as is".',
+      s4P2: "We are not responsible for damages resulting from the use or inability to use the site, except in cases provided by law.",
+      s5Title: "Third-Party Links",
+      s5P1: "The site may contain links to third-party websites. We do not control these sites and are not responsible for their content or privacy practices.",
+      s6Title: "Applicable Law and Jurisdiction",
+      s6P1: "These Terms are governed by Mozambican law. Any dispute will be submitted to the competent courts of Maputo, Mozambique.",
+      s7Title: "Changes and Contact",
+      s7P1: "We reserve the right to change these Terms at any time. The version in force is always the one published on this page. For questions, contact us at contato@phandatechsolutions.com.",
+      contactNote: "For any questions about these Terms, contact us:",
+    },
+
+    // ===== 404 =====
+    notFound: {
+      title: "Page not found",
+      text: "The page you are looking for does not exist or has been moved. But don't worry — we are here to help.",
+      homeButton: "Back to home",
+      faqButton: "View frequently asked questions",
+    },
   },
 
   es: {
@@ -576,7 +920,7 @@ const messages = {
       },
     },
 
-    // ===== Portafolio =====
+    // ===== Portafolio (home) =====
     portfolioEyebrow: "Portafolio",
     portfolioTitle: "Proyectos que ya están transformando sectores",
     portfolioIntro:
@@ -643,13 +987,185 @@ const messages = {
     sendOptionLabel: "Enviar",
     sending: "Enviando...",
 
+    // ===== Info de Contacto =====
+    contactInfo: {
+      addressTitle: "Dirección",
+      address:
+        "Ciudad de Maputo, Barrio de Zimpeto, Avenida de Moçambique, Número 565, Planta Baja",
+      phoneTitle: "Teléfono / WhatsApp",
+      hoursTitle: "Horario de Atención",
+      hours: "Lun–Vie: 8h–18h · Sábado: 8h–13h · Chat 24/7",
+    },
+
+    // ===== Incubación =====
+    incubation: {
+      text: "Incubación ONIT TechnoPlus · con el patrocinio de la UNDP",
+    },
+
+    // ===== Alianzas =====
+    partnership: {
+      title: "Estamos abiertos a alianzas",
+      description:
+        "Buscamos organizaciones e instituciones que quieran modernizar sus procesos con nosotros. Crezcamos juntos.",
+      cta: "Quiero ser socio",
+    },
+
     // ===== Pie de página =====
     footerDescription:
       "Soluciones tecnológicas que modernizan los sectores esenciales de la economía.",
     footerLinksTitle: "Navegación",
     footerServicesTitle: "Sectores",
     footerContactTitle: "Contacto",
+    footerPrivacy: "Política de Privacidad",
+    footerTerms: "Términos de Uso",
     copyRight: "Phanda Tech Solutions. Todos los derechos reservados.",
+
+    // ===== Página Sobre =====
+    aboutPage: {
+      eyebrow: "Sobre Nosotros",
+      title: "Quiénes somos",
+      subtitle:
+        "Un equipo mozambiqueño enfocado en modernizar los sectores esenciales con tecnología fiable, segura y usable.",
+      missionTitle: "Misión",
+      missionText:
+        "Simplificar procesos y ampliar el acceso a servicios esenciales mediante tecnología con impacto real.",
+      visionTitle: "Visión",
+      visionText:
+        "Ser referencia en Mozambique en la modernización digital de organizaciones en sectores esenciales.",
+      valuesTitle: "Valores",
+      valuesText:
+        "Fiabilidad, seguridad, usabilidad y compromiso con resultados concretos para nuestros socios.",
+      ceoEyebrow: "Liderazgo",
+      ceoName: "José Julai Ritsure",
+      ceoRole: "CEO y Director General",
+      ceoBio1:
+        "Ingeniero de Software especializado en desarrollo backend e integración de sistemas, con sólida experiencia en Java, Spring Boot, Micronaut, Angular y Vue. Fuerte experiencia en el diseño de APIs RESTful, integraciones de sistemas y arquitecturas escalables.",
+      ceoBio2:
+        "Con experiencia en organizaciones como CEDSIF, C-SAUDE, Friends In Global Health y Atende Certo, lidera Phanda Tech Solutions con el compromiso de entregar soluciones que generan impacto real para los usuarios finales — con un fuerte enfoque en usabilidad, rendimiento y experiencia del usuario.",
+      teamEyebrow: "Equipo",
+      teamTitle: "Quién construye Phanda",
+      teamSubtitle:
+        "Un equipo dedicado, apasionado por la innovación y comprometido con la excelencia.",
+      teamMember1Name: "[Nombre del Miembro 1]",
+      teamMember1Role: "[Cargo]",
+      teamMember2Name: "[Nombre del Miembro 2]",
+      teamMember2Role: "[Cargo]",
+      teamMember3Name: "[Nombre del Miembro 3]",
+      teamMember3Role: "[Cargo]",
+    },
+
+    // ===== Página Portafolio (draft) =====
+    portfolioPage: {
+      eyebrow: "Portafolio",
+      title: "Proyectos que ya están transformando sectores",
+      subtitle:
+        "Estamos construyendo nuestro portafolio con proyectos reales. Pronto compartiremos aquí los primeros casos.",
+      draftTitle: "Portafolio en construcción",
+      draftText:
+        "Preferimos publicar casos de estudio cuando los resultados sean reales y medibles. Estamos trabajando lado a lado con organizaciones socias para garantizar que cada solución entregue el impacto prometido. Pronto, este espacio se llenará con historias reales de transformación.",
+      ctaButton: "Quiero ser socio piloto",
+      comingSoon: "Próximamente",
+    },
+
+    // ===== FAQ =====
+    faqPage: {
+      eyebrow: "Preguntas Frecuentes",
+      title: "¿Tiene dudas? Nosotros respondemos.",
+      subtitle:
+        "Hemos reunido las preguntas más comunes sobre nuestros servicios, plazos y formas de trabajo.",
+      ctaText: "¿No encontró la respuesta que buscaba?",
+      ctaButton: "Hablemos",
+      q1: "¿Qué servicios ofrece Phanda Tech Solutions?",
+      a1: "Ofrecemos soluciones digitales para organizaciones en Salud, Educación, Industria y Negocios — incluyendo desarrollo web y móvil, sistemas a medida, consultoría en TI, infraestructura de red, alojamiento, capacitación en TIC y suministro de equipos.",
+      q2: "¿Trabajan solo en Mozambique?",
+      a2: "Nuestra base está en Mozambique, pero trabajamos de forma remota con clientes en cualquier ubicación.",
+      q3: "¿Cuánto tiempo tarda un proyecto?",
+      a3: "Depende de la complejidad. Un sitio institucional puede tardar 2–4 semanas; una plataforma a medida puede tardar 2–6 meses. Tras una conversación inicial, presentamos una propuesta con plazos concretos.",
+      q4: "¿Cómo funciona el proceso de trabajo?",
+      a4: "Comenzamos con una reunión de descubrimiento para entender el desafío, seguida de una propuesta técnica y comercial. Luego trabajamos en ciclos cortos con entregas frecuentes y validación continua.",
+      q5: "¿Ofrecen soporte después de la entrega?",
+      a5: "Sí. Todos los proyectos incluyen un período de garantía y soporte. También tenemos planes de mantenimiento continuo adaptados a cada cliente.",
+      q6: "¿Cómo puedo pedir un presupuesto?",
+      a6: "Basta con rellenar el formulario de contacto en el sitio, enviar un email a contato@phandatechsolutions.com o hablar con nosotros por WhatsApp +258 84 709 7334. Respondemos en menos de 24 horas hábiles.",
+    },
+
+    // ===== Política de Privacidad =====
+    privacyPage: {
+      eyebrow: "Legal",
+      title: "Política de Privacidad",
+      lastUpdated: "Última actualización: Diciembre de 2025",
+      intro:
+        "Phanda Tech Solutions valora su privacidad. Esta Política describe cómo recopilamos, usamos, almacenamos y protegemos sus datos personales, en cumplimiento de la Ley n.º 12/2019 (Ley de Protección de Datos Personales de Mozambique) y el Reglamento General de Protección de Datos (RGPD) de la Unión Europea, cuando sea aplicable.",
+      s1Title: "Responsable del Tratamiento",
+      s1P1: "El responsable del tratamiento de sus datos es Phanda Tech Solutions, con sede en Ciudad de Maputo, Barrio de Zimpeto, Avenida de Moçambique, Número 565, Planta Baja.",
+      s1P2: "Para cuestiones relacionadas con privacidad, contáctenos en contato@phandatechsolutions.com.",
+      s2Title: "Datos que Recopilamos",
+      s2P1: "Recopilamos solo los datos necesarios para responder a su contacto y prestar nuestros servicios:",
+      s2L1: "Nombre y dirección de email (a través del formulario de contacto);",
+      s2L2: "Número de teléfono (cuando se proporciona voluntariamente);",
+      s2L3: "Contenido del mensaje enviado;",
+      s2L4: "Datos técnicos de navegación (dirección IP, tipo de navegador, páginas visitadas);",
+      s2L5: "Datos de uso anónimos para mejorar el sitio.",
+      s3Title: "Finalidades del Tratamiento",
+      s3P1: "Sus datos se utilizan para: responder a solicitudes de contacto; prestar servicios contratados; cumplir obligaciones legales; y mejorar la experiencia en el sitio.",
+      s3P2: "No utilizamos sus datos para marketing sin su consentimiento expreso.",
+      s4Title: "Bases Legales",
+      s4P1: "El tratamiento de sus datos se basa en:",
+      s4L1: "Consentimiento (para responder al formulario de contacto);",
+      s4L2: "Ejecución de contrato (cuando sea aplicable);",
+      s4L3: "Interés legítimo (mejora del sitio y seguridad);",
+      s4L4: "Cumplimiento de obligación legal;",
+      s4L5: "Consentimiento para comunicaciones de marketing.",
+      s5Title: "Compartición de Datos",
+      s5P1: "No vendemos ni alquilamos sus datos. Podemos compartir datos con proveedores de servicios técnicos (por ejemplo, servicios de email y alojamiento) estrictamente necesarios para la operación — siempre con garantías de confidencialidad.",
+      s5P2: "Cuando lo exija la ley, podemos divulgar datos a las autoridades competentes.",
+      s6Title: "Sus Derechos",
+      s6P1: "En virtud de la ley mozambiqueña y del RGPD, tiene derecho a:",
+      s6L1: "Acceder a sus datos personales;",
+      s6L2: "Solicitar la rectificación o eliminación de los datos;",
+      s6L3: "Oponerse al tratamiento o solicitar su limitación;",
+      s6L4: "Solicitar la portabilidad de los datos y retirar el consentimiento en cualquier momento.",
+      s7Title: "Seguridad y Conservación",
+      s7P1: "Adoptamos medidas técnicas y organizativas adecuadas para proteger sus datos contra acceso no autorizado, pérdida o alteración. Conservamos los datos solo durante el tiempo necesario para las finalidades descritas o según lo exija la ley.",
+      s8Title: "Cambios y Contacto",
+      s8P1: "Esta Política puede actualizarse periódicamente. La fecha de la última actualización se indica en la parte superior. Recomendamos su consulta regular.",
+      s8P2: "Para ejercer sus derechos o aclarar dudas, contáctenos en contato@phandatechsolutions.com.",
+      contactNote: "Para cualquier cuestión sobre esta Política, contáctenos:",
+    },
+
+    // ===== Términos de Uso =====
+    termsPage: {
+      eyebrow: "Legal",
+      title: "Términos de Uso",
+      lastUpdated: "Última actualización: Diciembre de 2025",
+      intro:
+        "Bienvenido al sitio de Phanda Tech Solutions. Al acceder y utilizar este sitio, acepta los presentes Términos de Uso. Si no está de acuerdo, le pedimos que no utilice el sitio.",
+      s1Title: "Objeto",
+      s1P1: "Este sitio tiene como objetivo presentar Phanda Tech Solutions, sus servicios y sectores de actuación, y facilitar el contacto con potenciales clientes y socios.",
+      s1P2: "El uso del sitio no establece ninguna relación contractual entre el usuario y Phanda Tech Solutions, salvo cuando se acuerde expresamente.",
+      s2Title: "Propiedad Intelectual",
+      s2P1: "Todos los contenidos del sitio (textos, imágenes, logotipos, diseño, código) son propiedad de Phanda Tech Solutions o de sus licenciantes y están protegidos por la legislación aplicable. Se prohíbe la reproducción sin autorización previa por escrito.",
+      s3Title: "Uso Permitido",
+      s3P1: "El usuario se compromete a utilizar el sitio de forma lícita, no realizando acciones que puedan dañar, sobrecargar o comprometer el funcionamiento del sitio o la seguridad de terceros.",
+      s4Title: "Limitación de Responsabilidad",
+      s4P1: 'Phanda Tech Solutions hace esfuerzos para mantener la información actualizada y correcta, pero no garantiza la ausencia de errores u omisiones. El sitio se proporciona "tal cual".',
+      s4P2: "No nos responsabilizamos por daños resultantes del uso o imposibilidad de uso del sitio, salvo en los casos previstos por la ley.",
+      s5Title: "Enlaces a Terceros",
+      s5P1: "El sitio puede contener enlaces a sitios de terceros. No controlamos esos sitios y no nos responsabilizamos por su contenido o prácticas de privacidad.",
+      s6Title: "Ley Aplicable y Jurisdicción",
+      s6P1: "Los presentes Términos se rigen por la ley mozambiqueña. Cualquier litigio se someterá a los tribunales competentes de Maputo, Mozambique.",
+      s7Title: "Cambios y Contacto",
+      s7P1: "Nos reservamos el derecho de modificar estos Términos en cualquier momento. La versión vigente es siempre la publicada en esta página. Para cuestiones, contáctenos en contato@phandatechsolutions.com.",
+      contactNote: "Para cualquier cuestión sobre estos Términos, contáctenos:",
+    },
+
+    // ===== 404 =====
+    notFound: {
+      title: "Página no encontrada",
+      text: "La página que busca no existe o ha sido movida. Pero no se preocupe — estamos aquí para ayudar.",
+      homeButton: "Volver al inicio",
+      faqButton: "Ver preguntas frecuentes",
+    },
   },
 
   fr: {
@@ -795,7 +1311,7 @@ const messages = {
       },
     },
 
-    // ===== Portfolio =====
+    // ===== Portfolio (home) =====
     portfolioEyebrow: "Portfolio",
     portfolioTitle: "Des projets qui transforment déjà des secteurs",
     portfolioIntro:
@@ -862,13 +1378,187 @@ const messages = {
     sendOptionLabel: "Envoyer",
     sending: "Envoi...",
 
+    // ===== Coordonnées =====
+    contactInfo: {
+      addressTitle: "Adresse",
+      address:
+        "Ville de Maputo, Quartier de Zimpeto, Avenida de Moçambique, Numéro 565, Rez-de-chaussée",
+      phoneTitle: "Téléphone / WhatsApp",
+      hoursTitle: "Horaires d'Ouverture",
+      hours: "Lun–Ven : 8h–18h · Samedi : 8h–13h · Chat 24/7",
+    },
+
+    // ===== Incubation =====
+    incubation: {
+      text: "Incubation ONIT TechnoPlus · avec le parrainage du PNUD",
+    },
+
+    // ===== Partenariats =====
+    partnership: {
+      title: "Nous sommes ouverts aux partenariats",
+      description:
+        "Nous recherchons des organisations et institutions qui souhaitent moderniser leurs processus avec nous. Grandissons ensemble.",
+      cta: "Devenir partenaire",
+    },
+
     // ===== Pied de page =====
     footerDescription:
       "Des solutions technologiques qui modernisent les secteurs essentiels de l'économie.",
     footerLinksTitle: "Navigation",
     footerServicesTitle: "Secteurs",
     footerContactTitle: "Contact",
+    footerPrivacy: "Politique de Confidentialité",
+    footerTerms: "Conditions d'Utilisation",
     copyRight: "Phanda Tech Solutions. Tous droits réservés.",
+
+    // ===== Page À Propos =====
+    aboutPage: {
+      eyebrow: "À Propos",
+      title: "Qui sommes-nous",
+      subtitle:
+        "Une équipe mozambicaine axée sur la modernisation des secteurs essentiels avec une technologie fiable, sécurisée et facile à utiliser.",
+      missionTitle: "Mission",
+      missionText:
+        "Simplifier les processus et élargir l'accès aux services essentiels grâce à une technologie à impact réel.",
+      visionTitle: "Vision",
+      visionText:
+        "Être une référence au Mozambique dans la modernisation numérique des organisations des secteurs essentiels.",
+      valuesTitle: "Valeurs",
+      valuesText:
+        "Fiabilité, sécurité, facilité d'utilisation et engagement envers des résultats concrets pour nos partenaires.",
+      ceoEyebrow: "Direction",
+      ceoName: "José Julai Ritsure",
+      ceoRole: "PDG et Directeur Général",
+      ceoBio1:
+        "Ingénieur logiciel spécialisé dans le développement backend et l'intégration de systèmes, avec une solide expérience en Java, Spring Boot, Micronaut, Angular et Vue. Forte expertise dans la conception d'API RESTful, l'intégration de systèmes et les architectures évolutives.",
+      ceoBio2:
+        "Fort d'une expérience au sein d'organisations telles que CEDSIF, C-SAUDE, Friends In Global Health et Atende Certo, il dirige Phanda Tech Solutions avec l'engagement de livrer des solutions qui génèrent un impact réel pour les utilisateurs finaux — avec un fort accent sur la facilité d'utilisation, la performance et l'expérience utilisateur.",
+      teamEyebrow: "Équipe",
+      teamTitle: "Qui construit Phanda",
+      teamSubtitle:
+        "Une équipe dédiée, passionnée par l'innovation et engagée envers l'excellence.",
+      teamMember1Name: "[Nom du Membre 1]",
+      teamMember1Role: "[Poste]",
+      teamMember2Name: "[Nom du Membre 2]",
+      teamMember2Role: "[Poste]",
+      teamMember3Name: "[Nom du Membre 3]",
+      teamMember3Role: "[Poste]",
+    },
+
+    // ===== Page Portfolio (draft) =====
+    portfolioPage: {
+      eyebrow: "Portfolio",
+      title: "Des projets qui transforment déjà des secteurs",
+      subtitle:
+        "Nous construisons notre portfolio avec des projets réels. Bientôt, nous partagerons ici les premiers cas.",
+      draftTitle: "Portfolio en construction",
+      draftText:
+        "Nous préférons publier des études de cas lorsque les résultats sont réels et mesurables. Nous travaillons aux côtés d'organisations partenaires pour garantir que chaque solution délivre l'impact promis. Bientôt, cet espace sera rempli d'histoires réelles de transformation.",
+      ctaButton: "Devenir partenaire pilote",
+      comingSoon: "Bientôt disponible",
+    },
+
+    // ===== FAQ =====
+    faqPage: {
+      eyebrow: "Questions Fréquentes",
+      title: "Des questions ? Nous avons des réponses.",
+      subtitle:
+        "Nous avons rassemblé les questions les plus courantes sur nos services, délais et méthodes de travail.",
+      ctaText: "Vous n'avez pas trouvé la réponse que vous cherchiez ?",
+      ctaButton: "Parlons-en",
+      q1: "Quels services propose Phanda Tech Solutions ?",
+      a1: "Nous proposons des solutions numériques pour les organisations dans la Santé, l'Éducation, l'Industrie et les Affaires — notamment le développement web et mobile, les systèmes sur mesure, le conseil en TI, l'infrastructure réseau, l'hébergement, la formation en TIC et la fourniture d'équipements.",
+      q2: "Travaillez-vous uniquement au Mozambique ?",
+      a2: "Notre base est à Mozambique, mais nous travaillons à distance avec des clients partout dans le monde.",
+      q3: "Combien de temps prend un projet ?",
+      a3: "Cela dépend de la complexité. Un site institutionnel peut prendre 2 à 4 semaines ; une plateforme sur mesure peut prendre 2 à 6 mois. Après une première conversation, nous présentons une proposition avec des délais concrets.",
+      q4: "Comment fonctionne votre processus de travail ?",
+      a4: "Nous commençons par une réunion de découverte pour comprendre le défi, suivie d'une proposition technique et commerciale. Ensuite, nous travaillons en cycles courts avec des livraisons fréquentes et une validation continue.",
+      q5: "Proposez-vous un support après la livraison ?",
+      a5: "Oui. Tous les projets incluent une période de garantie et de support. Nous proposons également des plans de maintenance continue adaptés à chaque client.",
+      q6: "Comment puis-je demander un devis ?",
+      a6: "Il suffit de remplir le formulaire de contact sur le site, d'envoyer un email à contato@phandatechsolutions.com ou de nous parler sur WhatsApp +258 84 709 7334. Nous répondons sous 24 heures ouvrables.",
+    },
+
+    // ===== Politique de Confidentialité =====
+    privacyPage: {
+      eyebrow: "Légal",
+      title: "Politique de Confidentialité",
+      lastUpdated: "Dernière mise à jour : Décembre 2025",
+      intro:
+        "Phanda Tech Solutions accorde une grande importance à votre vie privée. Cette Politique décrit comment nous collectons, utilisons, stockons et protégeons vos données personnelles, conformément à la Loi n° 12/2019 (Loi sur la Protection des Données Personnelles du Mozambique) et au Règlement Général sur la Protection des Données (RGPD) de l'Union Européenne, le cas échéant.",
+      s1Title: "Responsable du Traitement",
+      s1P1: "Le responsable du traitement de vos données est Phanda Tech Solutions, dont le siège est situé à Ville de Maputo, Quartier de Zimpeto, Avenida de Moçambique, Numéro 565, Rez-de-chaussée.",
+      s1P2: "Pour toute question relative à la confidentialité, contactez-nous à contato@phandatechsolutions.com.",
+      s2Title: "Données Collectées",
+      s2P1: "Nous collectons uniquement les données nécessaires pour répondre à votre contact et fournir nos services :",
+      s2L1: "Nom et adresse email (via le formulaire de contact) ;",
+      s2L2: "Numéro de téléphone (lorsqu'il est fourni volontairement) ;",
+      s2L3: "Contenu du message envoyé ;",
+      s2L4: "Données techniques de navigation (adresse IP, type de navigateur, pages visitées) ;",
+      s2L5: "Données d'utilisation anonymes pour améliorer le site.",
+      s3Title: "Finalités du Traitement",
+      s3P1: "Vos données sont utilisées pour : répondre aux demandes de contact ; fournir les services contractés ; respecter les obligations légales ; et améliorer l'expérience sur le site.",
+      s3P2: "Nous n'utilisons pas vos données à des fins de marketing sans votre consentement exprès.",
+      s4Title: "Bases Légales",
+      s4P1: "Le traitement de vos données repose sur :",
+      s4L1: "Le consentement (pour répondre au formulaire de contact) ;",
+      s4L2: "L'exécution d'un contrat (le cas échéant) ;",
+      s4L3: "L'intérêt légitime (amélioration du site et sécurité) ;",
+      s4L4: "Le respect d'une obligation légale ;",
+      s4L5: "Le consentement pour les communications marketing.",
+      s5Title: "Partage des Données",
+      s5P1: "Nous ne vendons ni ne louons vos données. Nous pouvons partager des données avec des prestataires de services techniques (par exemple, services d'email et d'hébergement) strictement nécessaires à l'exploitation — toujours avec des garanties de confidentialité.",
+      s5P2: "Lorsque la loi l'exige, nous pouvons divulguer des données aux autorités compétentes.",
+      s6Title: "Vos Droits",
+      s6P1: "Conformément à la loi mozambicaine et au RGPD, vous avez le droit de :",
+      s6L1: "Accéder à vos données personnelles ;",
+      s6L2: "Demander la rectification ou la suppression des données ;",
+      s6L3: "Vous opposer au traitement ou demander sa limitation ;",
+      s6L4: "Demander la portabilité des données et retirer votre consentement à tout moment.",
+      s7Title: "Sécurité et Conservation",
+      s7P1: "Nous adoptons des mesures techniques et organisationnelles appropriées pour protéger vos données contre tout accès non autorisé, perte ou altération. Nous conservons les données uniquement pendant la durée nécessaire aux finalités décrites ou conformément à la loi.",
+      s8Title: "Modifications et Contact",
+      s8P1: "Cette Politique peut être mise à jour périodiquement. La date de la dernière mise à jour est indiquée en haut. Nous recommandons de la consulter régulièrement.",
+      s8P2: "Pour exercer vos droits ou clarifier des doutes, contactez-nous à contato@phandatechsolutions.com.",
+      contactNote:
+        "Pour toute question concernant cette Politique, contactez-nous :",
+    },
+
+    // ===== Conditions d'Utilisation =====
+    termsPage: {
+      eyebrow: "Légal",
+      title: "Conditions d'Utilisation",
+      lastUpdated: "Dernière mise à jour : Décembre 2025",
+      intro:
+        "Bienvenue sur le site de Phanda Tech Solutions. En accédant et en utilisant ce site, vous acceptez les présentes Conditions d'Utilisation. Si vous n'êtes pas d'accord, veuillez ne pas utiliser le site.",
+      s1Title: "Objet",
+      s1P1: "Ce site a pour objectif de présenter Phanda Tech Solutions, ses services et secteurs d'activité, et de faciliter le contact avec des clients et partenaires potentiels.",
+      s1P2: "L'utilisation du site n'établit aucune relation contractuelle entre l'utilisateur et Phanda Tech Solutions, sauf accord exprès.",
+      s2Title: "Propriété Intellectuelle",
+      s2P1: "Tous les contenus du site (textes, images, logos, design, code) sont la propriété de Phanda Tech Solutions ou de ses concédants et sont protégés par la législation applicable. La reproduction sans autorisation écrite préalable est interdite.",
+      s3Title: "Utilisation Autorisée",
+      s3P1: "L'utilisateur s'engage à utiliser le site de manière licite, en s'abstenant de toute action susceptible d'endommager, de surcharger ou de compromettre le fonctionnement du site ou la sécurité de tiers.",
+      s4Title: "Limitation de Responsabilité",
+      s4P1: "Phanda Tech Solutions s'efforce de maintenir les informations à jour et correctes, mais ne garantit pas l'absence d'erreurs ou d'omissions. Le site est fourni \"tel quel\".",
+      s4P2: "Nous ne sommes pas responsables des dommages résultant de l'utilisation ou de l'impossibilité d'utiliser le site, sauf dans les cas prévus par la loi.",
+      s5Title: "Liens vers des Tiers",
+      s5P1: "Le site peut contenir des liens vers des sites tiers. Nous ne contrôlons pas ces sites et ne sommes pas responsables de leur contenu ou de leurs pratiques de confidentialité.",
+      s6Title: "Droit Applicable et Juridiction",
+      s6P1: "Les présentes Conditions sont régies par le droit mozambicain. Tout litige sera soumis aux tribunaux compétents de Maputo, Mozambique.",
+      s7Title: "Modifications et Contact",
+      s7P1: "Nous nous réservons le droit de modifier ces Conditions à tout moment. La version en vigueur est toujours celle publiée sur cette page. Pour toute question, contactez-nous à contato@phandatechsolutions.com.",
+      contactNote:
+        "Pour toute question concernant ces Conditions, contactez-nous :",
+    },
+
+    // ===== 404 =====
+    notFound: {
+      title: "Page introuvable",
+      text: "La page que vous recherchez n'existe pas ou a été déplacée. Mais ne vous inquiétez pas — nous sommes là pour vous aider.",
+      homeButton: "Retour à l'accueil",
+      faqButton: "Voir les questions fréquentes",
+    },
   },
 };
 

@@ -2,6 +2,7 @@
   <footer class="footer">
     <div class="container">
       <div class="row g-4">
+        <!-- Marca -->
         <div class="col-lg-4">
           <div class="d-flex align-items-center mb-3">
             <img
@@ -20,45 +21,60 @@
           <p class="footer-desc">{{ $t("footerDescription") }}</p>
         </div>
 
+        <!-- Navegação -->
         <div class="col-lg-2 col-6">
           <h6 class="footer-heading">{{ $t("footerLinksTitle") }}</h6>
           <ul class="footer-links">
             <li>
-              <a href="#inicio">{{ $t("home") }}</a>
+              <RouterLink to="/">{{ $t("home") }}</RouterLink>
             </li>
             <li>
-              <a href="#sobre">{{ $t("about") }}</a>
+              <RouterLink to="/sobre">{{ $t("about") }}</RouterLink>
             </li>
             <li>
-              <a href="#sectores">{{ $t("sectorsMenuLabel") }}</a>
+              <RouterLink to="/portfolio">{{
+                $t("portfolioMenuLabel")
+              }}</RouterLink>
             </li>
-            <li>
-              <a href="#portfolio">{{ $t("portfolioMenuLabel") }}</a>
-            </li>
+            <li><RouterLink to="/faq">FAQ</RouterLink></li>
           </ul>
         </div>
 
+        <!-- Sectores -->
         <div class="col-lg-2 col-6">
           <h6 class="footer-heading">{{ $t("footerServicesTitle") }}</h6>
           <ul class="footer-links">
             <li>
-              <a href="#sectores">{{ $t("sectors.education.title") }}</a>
+              <RouterLink to="/#sectores">{{
+                $t("sectors.health.title")
+              }}</RouterLink>
             </li>
             <li>
-              <a href="#sectores">{{ $t("sectors.health.title") }}</a>
+              <RouterLink to="/#sectores">{{
+                $t("sectors.education.title")
+              }}</RouterLink>
             </li>
             <li>
-              <a href="#sectores">{{ $t("sectors.industry.title") }}</a>
+              <RouterLink to="/#sectores">{{
+                $t("sectors.industry.title")
+              }}</RouterLink>
             </li>
             <li>
-              <a href="#sectores">{{ $t("sectors.business.title") }}</a>
+              <RouterLink to="/#sectores">{{
+                $t("sectors.business.title")
+              }}</RouterLink>
             </li>
           </ul>
         </div>
 
+        <!-- Contacto -->
         <div class="col-lg-4">
           <h6 class="footer-heading">{{ $t("footerContactTitle") }}</h6>
           <ul class="footer-contact">
+            <li>
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>{{ $t("contactInfo.address") }}</span>
+            </li>
             <li>
               <i class="bi bi-envelope-fill"></i>
               <a href="mailto:contato@phandatechsolutions.com">
@@ -66,8 +82,22 @@
               </a>
             </li>
             <li>
-              <i class="bi bi-globe"></i>
-              <span>phandatechsolutions.com</span>
+              <i class="bi bi-telephone-fill"></i>
+              <a href="tel:+258847097334">+258 84 709 7334</a>
+            </li>
+            <li>
+              <i class="fab fa-whatsapp"></i>
+              <a
+                href="https://wa.me/258847097334?text=Ol%C3%A1%20Phanda%20Tech%20Solutions!"
+                target="_blank"
+                rel="noopener"
+              >
+                +258 84 709 7334
+              </a>
+            </li>
+            <li>
+              <i class="bi bi-clock-fill"></i>
+              <span>{{ $t("contactInfo.hours") }}</span>
             </li>
           </ul>
 
@@ -108,14 +138,21 @@
         </div>
       </div>
 
+      <!-- Legal -->
       <div class="footer-bottom">
         <p class="mb-0">&copy; {{ currentYear }} {{ $t("copyRight") }}</p>
+        <div class="footer-legal-links">
+          <RouterLink to="/privacidade">{{ $t("footerPrivacy") }}</RouterLink>
+          <span class="divider">·</span>
+          <RouterLink to="/termos">{{ $t("footerTerms") }}</RouterLink>
+        </div>
       </div>
     </div>
   </footer>
 </template>
 
 <script setup>
+import { RouterLink } from "vue-router";
 const currentYear = new Date().getFullYear();
 </script>
 
@@ -131,6 +168,7 @@ const currentYear = new Date().getFullYear();
   object-fit: cover;
 }
 
+/* Marca com três cores */
 .footer-brand {
   font-family: var(--font-display);
   font-weight: 800;
@@ -141,20 +179,13 @@ const currentYear = new Date().getFullYear();
   flex-wrap: wrap;
   gap: 0 6px;
 }
-
 .footer-phanda {
   color: var(--phanda-gold);
 }
-
 .footer-tech {
   color: var(--phanda-gold);
 }
-
 .footer-solutions {
-  color: var(--phanda-gold);
-}
-
-.footer-accent {
   color: var(--phanda-gold);
 }
 
@@ -180,23 +211,27 @@ const currentYear = new Date().getFullYear();
 .footer-links a {
   color: rgba(255, 255, 255, 0.7);
 }
-
 .footer-links a:hover {
   color: var(--phanda-gold);
 }
 
 .footer-contact li {
   display: flex;
-  align-items: center;
-  gap: 8px;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
 }
-
 .footer-contact i {
   color: var(--phanda-gold);
+  margin-top: 3px;
+  flex-shrink: 0;
 }
-
 .footer-contact a {
   color: rgba(255, 255, 255, 0.8);
+  word-break: break-word;
+}
+.footer-contact a:hover {
+  color: var(--phanda-gold);
 }
 
 .footer-social {
@@ -204,13 +239,11 @@ const currentYear = new Date().getFullYear();
   display: flex;
   gap: 14px;
 }
-
 .footer-social a {
   color: rgba(255, 255, 255, 0.7);
   font-size: 1.1rem;
   transition: color 0.2s;
 }
-
 .footer-social a:hover {
   color: var(--phanda-gold);
 }
@@ -219,8 +252,27 @@ const currentYear = new Date().getFullYear();
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   margin-top: 48px;
   padding: 24px 0;
-  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
   font-size: 0.85rem;
   color: rgba(255, 255, 255, 0.5);
+}
+
+.footer-legal-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.footer-legal-links a {
+  color: rgba(255, 255, 255, 0.6);
+}
+.footer-legal-links a:hover {
+  color: var(--phanda-gold);
+}
+.footer-legal-links .divider {
+  color: rgba(255, 255, 255, 0.3);
 }
 </style>

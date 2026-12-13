@@ -1,6 +1,7 @@
 <template>
   <section id="contacto" class="section bg-white">
     <div class="container">
+      <!-- Cabeçalho -->
       <div class="text-center">
         <span class="eyebrow" data-aos="fade-up">{{
           $t("contactEyebrow")
@@ -13,6 +14,41 @@
         </p>
       </div>
 
+      <!-- Cards de contacto -->
+      <div class="row g-4 mb-5 justify-content-center" data-aos="fade-up">
+        <div class="col-md-4">
+          <div class="contact-info-card">
+            <i class="bi bi-geo-alt-fill"></i>
+            <h5>{{ $t("contactInfo.addressTitle") }}</h5>
+            <p>{{ $t("contactInfo.address") }}</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="contact-info-card">
+            <i class="bi bi-telephone-fill"></i>
+            <h5>{{ $t("contactInfo.phoneTitle") }}</h5>
+            <p>
+              <a href="tel:+258847097334">+258 84 709 7334</a><br />
+              <a
+                href="https://wa.me/258847097334?text=Ol%C3%A1%20Phanda%20Tech%20Solutions!"
+                target="_blank"
+                rel="noopener"
+              >
+                WhatsApp: +258 84 709 7334
+              </a>
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="contact-info-card">
+            <i class="bi bi-clock-fill"></i>
+            <h5>{{ $t("contactInfo.hoursTitle") }}</h5>
+            <p>{{ $t("contactInfo.hours") }}</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulário -->
       <div class="row justify-content-center">
         <div class="col-lg-8" data-aos="fade-up">
           <form class="contact-form" @submit.prevent="enviarContacto">
@@ -113,6 +149,51 @@ async function enviarContacto() {
 </script>
 
 <style scoped>
+/* ===== Cards de contacto ===== */
+.contact-info-card {
+  background: #fff;
+  border: 1px solid var(--phanda-border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  text-align: center;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.contact-info-card:hover {
+  border-color: var(--phanda-green);
+  box-shadow: var(--shadow-md);
+}
+
+.contact-info-card i {
+  font-size: 1.8rem;
+  color: var(--phanda-green);
+  margin-bottom: 12px;
+  display: block;
+}
+
+.contact-info-card h5 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.contact-info-card p {
+  font-size: 0.9rem;
+  color: var(--phanda-slate);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.contact-info-card a {
+  color: var(--phanda-green);
+  font-weight: 500;
+}
+
+.contact-info-card a:hover {
+  color: var(--phanda-green-light);
+}
+
+/* ===== Formulário ===== */
 .contact-form {
   background: var(--phanda-surface);
   border: 1px solid var(--phanda-border);

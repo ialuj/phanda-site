@@ -35,23 +35,30 @@
       <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
         <ul class="navbar-nav align-items-lg-center gap-lg-1">
           <li class="nav-item">
-            <a class="nav-link" href="#inicio">{{ $t("home") }}</a>
+            <RouterLink class="nav-link" to="/">{{ $t("home") }}</RouterLink>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#sobre">{{ $t("about") }}</a>
+            <RouterLink class="nav-link" to="/sobre">{{
+              $t("about")
+            }}</RouterLink>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#sectores">{{
+            <RouterLink class="nav-link" to="/#sectores">{{
               $t("sectorsMenuLabel")
-            }}</a>
+            }}</RouterLink>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#portfolio">{{
+            <RouterLink class="nav-link" to="/portfolio">{{
               $t("portfolioMenuLabel")
-            }}</a>
+            }}</RouterLink>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#contacto">{{ $t("contact") }}</a>
+            <RouterLink class="nav-link" to="/faq">FAQ</RouterLink>
+          </li>
+          <li class="nav-item">
+            <RouterLink class="nav-link" to="/#contacto">{{
+              $t("contact")
+            }}</RouterLink>
           </li>
 
           <!-- Idiomas -->
@@ -61,7 +68,6 @@
               href="#"
               role="button"
               data-bs-toggle="dropdown"
-              aria-expanded="false"
             >
               {{ currentLanguage.toUpperCase() }}
             </a>
@@ -89,14 +95,12 @@
             </ul>
           </li>
 
-          <!-- CTA -->
           <li class="nav-item ms-lg-3">
-            <a href="#contacto" class="btn btn-phanda btn-sm px-3">
+            <RouterLink to="/#contacto" class="btn btn-phanda btn-sm px-3">
               {{ $t("contactCta") }}
-            </a>
+            </RouterLink>
           </li>
 
-          <!-- Redes Sociais -->
           <li class="nav-item d-flex align-items-center ms-lg-3 social-links">
             <a
               href="https://www.linkedin.com/company/phanda-tech-solutions"
@@ -132,6 +136,7 @@
 <script setup>
 import { useI18n } from "vue-i18n";
 import { ref, onMounted, onUnmounted } from "vue";
+import { RouterLink } from "vue-router";
 
 const { locale } = useI18n();
 const currentLanguage = ref(locale.value);
