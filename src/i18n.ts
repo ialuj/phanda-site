@@ -204,7 +204,7 @@ const messages = {
     contactUsTitleField: "Título",
     contactUsTitlePlaceholder: "Assunto do contato",
     contactUsEmailField: "E-mail",
-    contactUsEmailPlaceholder: "seu{'@'}email.com",
+    contactUsEmailPlaceholder: "seu{'{'@'}'}email.com",
     contactUsDescriptionField: "Descrição",
     contactUsDescriptionPlaceholder: "Descreva sua mensagem",
     sendOptionLabel: "Enviar",
@@ -309,7 +309,7 @@ const messages = {
       q5: "Oferecem suporte após a entrega?",
       a5: "Sim. Todos os projetos incluem um período de garantia e suporte. Temos também planos de manutenção contínua adaptados a cada cliente.",
       q6: "Como posso pedir um orçamento?",
-      a6: "Basta preencher o formulário de contacto no site, enviar email para contato@phandatechsolutions.com ou falar connosco pelo WhatsApp +258 84 709 7334. Respondemos em menos de 24 horas úteis.",
+      a6: "Basta preencher o formulário de contacto no site, enviar email para contato{'@'}phandatechsolutions.com ou falar connosco pelo WhatsApp +258 84 709 7334. Respondemos em menos de 24 horas úteis.",
     },
 
     // ===== Política de Privacidade =====
@@ -321,7 +321,7 @@ const messages = {
         "A Phanda Tech Solutions valoriza a sua privacidade. Esta Política descreve como recolhemos, usamos, armazenamos e protegemos os seus dados pessoais, em conformidade com a Lei n.º 12/2019 (Lei da Proteção de Dados Pessoais de Moçambique) e o Regulamento Geral sobre a Proteção de Dados (RGPD) da União Europeia, quando aplicável.",
       s1Title: "Responsável pelo Tratamento",
       s1P1: "O responsável pelo tratamento dos seus dados é a Phanda Tech Solutions, com sede na Cidade de Maputo, Bairro de Zimpeto, Avenida de Moçambique, Número 565, R/C.",
-      s1P2: "Para questões relacionadas com privacidade, contacte-nos através de contato@phandatechsolutions.com.",
+      s1P2: "Para questões relacionadas com privacidade, contacte-nos através de contato{'@'}phandatechsolutions.com.",
       s2Title: "Dados que Recolhemos",
       s2P1: "Recolhemos apenas os dados necessários para responder ao seu contacto e prestar os nossos serviços:",
       s2L1: "Nome e endereço de email (através do formulário de contacto);",
@@ -352,7 +352,7 @@ const messages = {
       s7P1: "Adotamos medidas técnicas e organizativas adequadas para proteger os seus dados contra acesso não autorizado, perda ou alteração. Conservamos os dados apenas pelo tempo necessário às finalidades descritas ou conforme exigido por lei.",
       s8Title: "Alterações e Contacto",
       s8P1: "Esta Política pode ser atualizada periodicamente. A data da última atualização está indicada no topo. Recomendamos a sua consulta regular.",
-      s8P2: "Para exercer os seus direitos ou esclarecer dúvidas, contacte-nos através de contato@phandatechsolutions.com.",
+      s8P2: "Para exercer os seus direitos ou esclarecer dúvidas, contacte-nos através de contato{'@'}phandatechsolutions.com.",
       contactNote: "Para qualquer questão sobre esta Política, contacte-nos:",
     },
 
@@ -378,7 +378,7 @@ const messages = {
       s6Title: "Lei Aplicável e Foro",
       s6P1: "Os presentes Termos são regidos pela lei moçambicana. Qualquer litígio será submetido aos tribunais competentes de Maputo, Moçambique.",
       s7Title: "Alterações e Contacto",
-      s7P1: "Reservamo-nos o direito de alterar estes Termos a qualquer momento. A versão em vigor é sempre a publicada nesta página. Para questões, contacte-nos através de contato@phandatechsolutions.com.",
+      s7P1: "Reservamo-nos o direito de alterar estes Termos a qualquer momento. A versão em vigor é sempre a publicada nesta página. Para questões, contacte-nos através de contato{'@'}phandatechsolutions.com.",
       contactNote: "Para qualquer questão sobre estes Termos, contacte-nos:",
     },
 
@@ -591,7 +591,7 @@ const messages = {
     contactUsTitleField: "Title",
     contactUsTitlePlaceholder: "Subject of the contact",
     contactUsEmailField: "Email",
-    contactUsEmailPlaceholder: "your{'@'}email.com",
+    contactUsEmailPlaceholder: "your{'{'@'}'}email.com",
     contactUsDescriptionField: "Description",
     contactUsDescriptionPlaceholder: "Describe your message",
     sendOptionLabel: "Send",
@@ -696,7 +696,7 @@ const messages = {
       q5: "Do you offer post-delivery support?",
       a5: "Yes. All projects include a warranty and support period. We also have ongoing maintenance plans tailored to each client.",
       q6: "How can I request a quote?",
-      a6: "Simply fill in the contact form on the website, send an email to contato@phandatechsolutions.com or talk to us on WhatsApp +258 84 709 7334. We respond within 24 business hours.",
+      a6: "Simply fill in the contact form on the website, send an email to contato{'@'}phandatechsolutions.com or talk to us on WhatsApp +258 84 709 7334. We respond within 24 business hours.",
     },
 
     // ===== Privacy Policy =====
@@ -708,7 +708,7 @@ const messages = {
         "Phanda Tech Solutions values your privacy. This Policy describes how we collect, use, store and protect your personal data, in compliance with Law No. 12/2019 (Mozambique's Personal Data Protection Law) and the European Union's General Data Protection Regulation (GDPR), where applicable.",
       s1Title: "Data Controller",
       s1P1: "The controller of your data is Phanda Tech Solutions, headquartered at Maputo City, Zimpeto Neighborhood, Avenida de Moçambique, Number 565, Ground Floor.",
-      s1P2: "For privacy-related questions, contact us at contato@phandatechsolutions.com.",
+      s1P2: "For privacy-related questions, contact us at contato{'@'}phandatechsolutions.com.",
       s2Title: "Data We Collect",
       s2P1: "We collect only the data necessary to respond to your contact and provide our services:",
       s2L1: "Name and email address (via the contact form);",
@@ -739,7 +739,7 @@ const messages = {
       s7P1: "We adopt appropriate technical and organizational measures to protect your data against unauthorized access, loss or alteration. We retain data only for as long as necessary for the purposes described or as required by law.",
       s8Title: "Changes and Contact",
       s8P1: "This Policy may be updated periodically. The date of the last update is indicated at the top. We recommend consulting it regularly.",
-      s8P2: "To exercise your rights or clarify doubts, contact us at contato@phandatechsolutions.com.",
+      s8P2: "To exercise your rights or clarify doubts, contact us at contato{'@'}phandatechsolutions.com.",
       contactNote: "For any questions about this Policy, contact us:",
     },
 
@@ -765,7 +765,7 @@ const messages = {
       s6Title: "Applicable Law and Jurisdiction",
       s6P1: "These Terms are governed by Mozambican law. Any dispute will be submitted to the competent courts of Maputo, Mozambique.",
       s7Title: "Changes and Contact",
-      s7P1: "We reserve the right to change these Terms at any time. The version in force is always the one published on this page. For questions, contact us at contato@phandatechsolutions.com.",
+      s7P1: "We reserve the right to change these Terms at any time. The version in force is always the one published on this page. For questions, contact us at contato{'@'}phandatechsolutions.com.",
       contactNote: "For any questions about these Terms, contact us:",
     },
 
@@ -981,7 +981,7 @@ const messages = {
     contactUsTitleField: "Título",
     contactUsTitlePlaceholder: "Asunto del contacto",
     contactUsEmailField: "Correo electrónico",
-    contactUsEmailPlaceholder: "tu{'@'}email.com",
+    contactUsEmailPlaceholder: "tu{'{'@'}'}email.com",
     contactUsDescriptionField: "Descripción",
     contactUsDescriptionPlaceholder: "Describe tu mensaje",
     sendOptionLabel: "Enviar",
@@ -1086,7 +1086,7 @@ const messages = {
       q5: "¿Ofrecen soporte después de la entrega?",
       a5: "Sí. Todos los proyectos incluyen un período de garantía y soporte. También tenemos planes de mantenimiento continuo adaptados a cada cliente.",
       q6: "¿Cómo puedo pedir un presupuesto?",
-      a6: "Basta con rellenar el formulario de contacto en el sitio, enviar un email a contato@phandatechsolutions.com o hablar con nosotros por WhatsApp +258 84 709 7334. Respondemos en menos de 24 horas hábiles.",
+      a6: "Basta con rellenar el formulario de contacto en el sitio, enviar un email a contato{'@'}phandatechsolutions.com o hablar con nosotros por WhatsApp +258 84 709 7334. Respondemos en menos de 24 horas hábiles.",
     },
 
     // ===== Política de Privacidad =====
@@ -1098,7 +1098,7 @@ const messages = {
         "Phanda Tech Solutions valora su privacidad. Esta Política describe cómo recopilamos, usamos, almacenamos y protegemos sus datos personales, en cumplimiento de la Ley n.º 12/2019 (Ley de Protección de Datos Personales de Mozambique) y el Reglamento General de Protección de Datos (RGPD) de la Unión Europea, cuando sea aplicable.",
       s1Title: "Responsable del Tratamiento",
       s1P1: "El responsable del tratamiento de sus datos es Phanda Tech Solutions, con sede en Ciudad de Maputo, Barrio de Zimpeto, Avenida de Moçambique, Número 565, Planta Baja.",
-      s1P2: "Para cuestiones relacionadas con privacidad, contáctenos en contato@phandatechsolutions.com.",
+      s1P2: "Para cuestiones relacionadas con privacidad, contáctenos en contato{'@'}phandatechsolutions.com.",
       s2Title: "Datos que Recopilamos",
       s2P1: "Recopilamos solo los datos necesarios para responder a su contacto y prestar nuestros servicios:",
       s2L1: "Nombre y dirección de email (a través del formulario de contacto);",
@@ -1129,7 +1129,7 @@ const messages = {
       s7P1: "Adoptamos medidas técnicas y organizativas adecuadas para proteger sus datos contra acceso no autorizado, pérdida o alteración. Conservamos los datos solo durante el tiempo necesario para las finalidades descritas o según lo exija la ley.",
       s8Title: "Cambios y Contacto",
       s8P1: "Esta Política puede actualizarse periódicamente. La fecha de la última actualización se indica en la parte superior. Recomendamos su consulta regular.",
-      s8P2: "Para ejercer sus derechos o aclarar dudas, contáctenos en contato@phandatechsolutions.com.",
+      s8P2: "Para ejercer sus derechos o aclarar dudas, contáctenos en contato{'@'}phandatechsolutions.com.",
       contactNote: "Para cualquier cuestión sobre esta Política, contáctenos:",
     },
 
@@ -1155,7 +1155,7 @@ const messages = {
       s6Title: "Ley Aplicable y Jurisdicción",
       s6P1: "Los presentes Términos se rigen por la ley mozambiqueña. Cualquier litigio se someterá a los tribunales competentes de Maputo, Mozambique.",
       s7Title: "Cambios y Contacto",
-      s7P1: "Nos reservamos el derecho de modificar estos Términos en cualquier momento. La versión vigente es siempre la publicada en esta página. Para cuestiones, contáctenos en contato@phandatechsolutions.com.",
+      s7P1: "Nos reservamos el derecho de modificar estos Términos en cualquier momento. La versión vigente es siempre la publicada en esta página. Para cuestiones, contáctenos en contato{'@'}phandatechsolutions.com.",
       contactNote: "Para cualquier cuestión sobre estos Términos, contáctenos:",
     },
 
@@ -1372,7 +1372,7 @@ const messages = {
     contactUsTitleField: "Titre",
     contactUsTitlePlaceholder: "Objet du contact",
     contactUsEmailField: "Email",
-    contactUsEmailPlaceholder: "votre{'@'}email.com",
+    contactUsEmailPlaceholder: "votre{'{'@'}'}email.com",
     contactUsDescriptionField: "Description",
     contactUsDescriptionPlaceholder: "Décrivez votre message",
     sendOptionLabel: "Envoyer",
@@ -1477,7 +1477,7 @@ const messages = {
       q5: "Proposez-vous un support après la livraison ?",
       a5: "Oui. Tous les projets incluent une période de garantie et de support. Nous proposons également des plans de maintenance continue adaptés à chaque client.",
       q6: "Comment puis-je demander un devis ?",
-      a6: "Il suffit de remplir le formulaire de contact sur le site, d'envoyer un email à contato@phandatechsolutions.com ou de nous parler sur WhatsApp +258 84 709 7334. Nous répondons sous 24 heures ouvrables.",
+      a6: "Il suffit de remplir le formulaire de contact sur le site, d'envoyer un email à contato{'@'}phandatechsolutions.com ou de nous parler sur WhatsApp +258 84 709 7334. Nous répondons sous 24 heures ouvrables.",
     },
 
     // ===== Politique de Confidentialité =====
@@ -1489,7 +1489,7 @@ const messages = {
         "Phanda Tech Solutions accorde une grande importance à votre vie privée. Cette Politique décrit comment nous collectons, utilisons, stockons et protégeons vos données personnelles, conformément à la Loi n° 12/2019 (Loi sur la Protection des Données Personnelles du Mozambique) et au Règlement Général sur la Protection des Données (RGPD) de l'Union Européenne, le cas échéant.",
       s1Title: "Responsable du Traitement",
       s1P1: "Le responsable du traitement de vos données est Phanda Tech Solutions, dont le siège est situé à Ville de Maputo, Quartier de Zimpeto, Avenida de Moçambique, Numéro 565, Rez-de-chaussée.",
-      s1P2: "Pour toute question relative à la confidentialité, contactez-nous à contato@phandatechsolutions.com.",
+      s1P2: "Pour toute question relative à la confidentialité, contactez-nous à contato{'@'}phandatechsolutions.com.",
       s2Title: "Données Collectées",
       s2P1: "Nous collectons uniquement les données nécessaires pour répondre à votre contact et fournir nos services :",
       s2L1: "Nom et adresse email (via le formulaire de contact) ;",
@@ -1520,7 +1520,7 @@ const messages = {
       s7P1: "Nous adoptons des mesures techniques et organisationnelles appropriées pour protéger vos données contre tout accès non autorisé, perte ou altération. Nous conservons les données uniquement pendant la durée nécessaire aux finalités décrites ou conformément à la loi.",
       s8Title: "Modifications et Contact",
       s8P1: "Cette Politique peut être mise à jour périodiquement. La date de la dernière mise à jour est indiquée en haut. Nous recommandons de la consulter régulièrement.",
-      s8P2: "Pour exercer vos droits ou clarifier des doutes, contactez-nous à contato@phandatechsolutions.com.",
+      s8P2: "Pour exercer vos droits ou clarifier des doutes, contactez-nous à contato{'@'}phandatechsolutions.com.",
       contactNote:
         "Pour toute question concernant cette Politique, contactez-nous :",
     },
@@ -1547,7 +1547,7 @@ const messages = {
       s6Title: "Droit Applicable et Juridiction",
       s6P1: "Les présentes Conditions sont régies par le droit mozambicain. Tout litige sera soumis aux tribunaux compétents de Maputo, Mozambique.",
       s7Title: "Modifications et Contact",
-      s7P1: "Nous nous réservons le droit de modifier ces Conditions à tout moment. La version en vigueur est toujours celle publiée sur cette page. Pour toute question, contactez-nous à contato@phandatechsolutions.com.",
+      s7P1: "Nous nous réservons le droit de modifier ces Conditions à tout moment. La version en vigueur est toujours celle publiée sur cette page. Pour toute question, contactez-nous à contato{'@'}phandatechsolutions.com.",
       contactNote:
         "Pour toute question concernant ces Conditions, contactez-nous :",
     },
