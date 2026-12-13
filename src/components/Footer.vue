@@ -12,7 +12,9 @@
               class="me-2 footer-logo"
             />
             <span class="footer-brand">
-              Phanda<span class="footer-accent">Tech</span>
+              <span class="footer-phanda">Phanda</span>
+              <span class="footer-tech">Tech</span>
+              <span class="footer-solutions">Solutions</span>
             </span>
           </div>
           <p class="footer-desc">{{ $t("footerDescription") }}</p>
@@ -133,7 +135,23 @@ const currentYear = new Date().getFullYear();
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 1.15rem;
-  color: #fff;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0 6px;
+}
+
+.footer-phanda {
+  color: var(--phanda-gold);
+}
+
+.footer-tech {
+  color: var(--phanda-gold);
+}
+
+.footer-solutions {
+  color: var(--phanda-gold);
 }
 
 .footer-accent {

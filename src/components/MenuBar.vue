@@ -14,7 +14,9 @@
           class="me-2 brand-logo"
         />
         <span class="brand-text">
-          Phanda<span class="brand-accent">Tech</span>
+          <span class="brand-phanda">Phanda</span>
+          <span class="brand-tech">Tech</span>
+          <span class="brand-solutions">Solutions</span>
         </span>
       </a>
 
@@ -173,9 +175,24 @@ onUnmounted(() => window.removeEventListener("scroll", handleScroll));
 .brand-text {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1.25rem;
-  color: var(--phanda-green-dark);
+  font-size: 1.15rem;
   letter-spacing: -0.02em;
+  line-height: 1.1;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0 6px;
+}
+
+.brand-phanda {
+  color: var(--phanda-ink);
+}
+
+.brand-tech {
+  color: var(--phanda-gold);
+}
+
+.brand-solutions {
+  color: var(--phanda-green);
 }
 
 .brand-accent {
