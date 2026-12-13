@@ -1,0 +1,131 @@
+/* ============================================================
+   PHANDA TECH SOLUTIONS — DESIGN SYSTEM
+   Componentes e utilitários reutilizáveis
+   ============================================================ */
+
+/* ===== Secções ===== */
+.section {
+  padding: var(--section-gap) 0;
+}
+
+.section-sm {
+  padding: 64px 0;
+}
+
+/* ===== Eyebrow (rótulo acima do título) ===== */
+.eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--phanda-green);
+  background: rgba(4, 77, 40, 0.08);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  margin-bottom: 16px;
+}
+
+.section-subtitle {
+  color: var(--phanda-slate);
+  font-size: 1.1rem;
+  max-width: 720px;
+  margin: 0 auto 48px;
+}
+
+/* ===== Botões ===== */
+.btn-phanda {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--phanda-green);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  padding: 12px 28px;
+  border-radius: var(--radius-sm);
+  transition: all 0.25s ease;
+}
+
+.btn-phanda:hover {
+  background: var(--phanda-green-light);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-phanda-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--phanda-green);
+  border: 2px solid var(--phanda-green);
+  font-weight: 600;
+  padding: 10px 26px;
+  border-radius: var(--radius-sm);
+  transition: all 0.25s ease;
+}
+
+.btn-phanda-outline:hover {
+  background: var(--phanda-green);
+  color: #fff;
+}
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--phanda-gold);
+  color: var(--phanda-ink);
+  font-weight: 700;
+  border: none;
+  padding: 12px 28px;
+  border-radius: var(--radius-sm);
+  transition: all 0.25s ease;
+}
+
+.btn-gold:hover {
+  background: var(--phanda-gold-light);
+  color: var(--phanda-ink);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ===== Cards ===== */
+.card-phanda {
+  background: #fff;
+  border: 1px solid var(--phanda-border);
+  border-radius: var(--radius-md);
+  padding: 32px;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.card-phanda:hover {
+  border-color: var(--phanda-green);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+/* ===== Utilitários ===== */
+.text-phanda-green {
+  color: var(--phanda-green) !important;
+}
+.text-phanda-gold {
+  color: var(--phanda-gold) !important;
+}
+.bg-phanda-green {
+  background-color: var(--phanda-green) !important;
+}
+.bg-phanda-surface {
+  background-color: var(--phanda-surface) !important;
+}

@@ -1,79 +1,80 @@
 <template>
-  <section id="contacto" class="py-5 bg-light">
+  <section id="contacto" class="section bg-white">
     <div class="container">
-      <h2 class="text-center mb-5 fw-bold icons">{{ $t("contactUsTitle") }}</h2>
+      <div class="text-center">
+        <span class="eyebrow" data-aos="fade-up">{{
+          $t("contactEyebrow")
+        }}</span>
+        <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
+          {{ $t("contactUsTitle") }}
+        </h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
+          {{ $t("contactSubtitle") }}
+        </p>
+      </div>
 
-      <form class="row g-3" @submit.prevent="enviarContacto">
-        <!-- Título -->
-        <div class="col-md-12">
-          <label for="titulo" class="form-label icons">{{
-            $t("contactUsTitleField")
-          }}</label>
-          <div class="input-group">
-            <span class="input-group-text"
-              ><i class="fas fa-heading icons"></i
-            ></span>
-            <input
-              type="text"
-              class="form-control"
-              id="titulo"
-              v-model="form.titulo"
-              :placeholder="$t('contactUsTitlePlaceholder')"
-              required
-            />
-          </div>
-        </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8" data-aos="fade-up">
+          <form class="contact-form" @submit.prevent="enviarContacto">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="titulo" class="form-label-modern">
+                  {{ $t("contactUsTitleField") }}
+                </label>
+                <input
+                  type="text"
+                  class="form-control-modern"
+                  id="titulo"
+                  v-model="form.titulo"
+                  :placeholder="$t('contactUsTitlePlaceholder')"
+                  required
+                />
+              </div>
 
-        <!-- E-mail -->
-        <div class="col-md-12">
-          <label for="email" class="form-label icons">{{
-            $t("contactUsEmailField")
-          }}</label>
-          <div class="input-group">
-            <span class="input-group-text"
-              ><i class="fas fa-envelope icons"></i
-            ></span>
-            <input
-              type="email"
-              class="form-control"
-              id="email"
-              v-model="form.email"
-              :placeholder="$t('contactUsEmailPlaceholder')"
-              required
-            />
-          </div>
-        </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label-modern">
+                  {{ $t("contactUsEmailField") }}
+                </label>
+                <input
+                  type="email"
+                  class="form-control-modern"
+                  id="email"
+                  v-model="form.email"
+                  :placeholder="$t('contactUsEmailPlaceholder')"
+                  required
+                />
+              </div>
 
-        <!-- Descrição -->
-        <div class="col-md-12">
-          <label for="descricao" class="form-label icons">{{
-            $t("contactUsDescriptionField")
-          }}</label>
-          <div class="input-group">
-            <span class="input-group-text"
-              ><i class="fas fa-comment-dots icons"></i
-            ></span>
-            <textarea
-              class="form-control"
-              id="descricao"
-              rows="4"
-              v-model="form.descricao"
-              :placeholder="$t('contactUsDescriptionPlaceholder')"
-              required
-            ></textarea>
-          </div>
-        </div>
+              <div class="col-12">
+                <label for="descricao" class="form-label-modern">
+                  {{ $t("contactUsDescriptionField") }}
+                </label>
+                <textarea
+                  class="form-control-modern"
+                  id="descricao"
+                  rows="5"
+                  v-model="form.descricao"
+                  :placeholder="$t('contactUsDescriptionPlaceholder')"
+                  required
+                ></textarea>
+              </div>
 
-        <!-- Botão de Enviar -->
-        <div class="col-12 text-center">
-          <button type="submit" class="btn mt-3 px-5" :disabled="enviando">
-            <i class="fas fa-paper-plane btn-text"></i>
-            <span class="btn-text">{{
-              enviando ? "A enviar..." : $t("sendOptionLabel")
-            }}</span>
-          </button>
+              <div class="col-12 text-center mt-4">
+                <button
+                  type="submit"
+                  class="btn-phanda px-5"
+                  :disabled="enviando"
+                >
+                  <i class="fas fa-paper-plane"></i>
+                  <span>{{
+                    enviando ? $t("sending") : $t("sendOptionLabel")
+                  }}</span>
+                </button>
+              </div>
+            </div>
+          </form>
         </div>
-      </form>
+      </div>
     </div>
   </section>
 </template>
@@ -81,17 +82,9 @@
 <script setup>
 import { ref } from "vue";
 
-// Objeto reativo com os dados do formulário
-const form = ref({
-  titulo: "",
-  email: "",
-  descricao: "",
-});
-
-// Estado para desativar o botão durante o envio
+const form = ref({ titulo: "", email: "", descricao: "" });
 const enviando = ref(false);
 
-// Função chamada ao submeter o formulário
 async function enviarContacto() {
   enviando.value = true;
 
@@ -106,7 +99,6 @@ async function enviarContacto() {
 
     if (dados.ok) {
       alert("Mensagem enviada com sucesso!");
-      // Limpar o formulário após envio bem-sucedido
       form.value = { titulo: "", email: "", descricao: "" };
     } else {
       alert("Erro ao enviar: " + (dados.error || "Tente novamente."));
@@ -121,16 +113,52 @@ async function enviarContacto() {
 </script>
 
 <style scoped>
-.btn {
-  background-color: #027906; /* Cor primária ajustada para o tema */
+.contact-form {
+  background: var(--phanda-surface);
+  border: 1px solid var(--phanda-border);
+  border-radius: var(--radius-lg);
+  padding: 40px;
 }
 
-.btn-text {
-  color: white;
-  font-weight: bold;
+.form-label-modern {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--phanda-ink);
+  margin-bottom: 8px;
+  display: block;
 }
 
-.icons {
-  color: #027906;
+.form-control-modern {
+  width: 100%;
+  border: 1px solid var(--phanda-border);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  font-family: var(--font-body);
+  background: #fff;
+  color: var(--phanda-ink);
+  transition: all 0.2s ease;
+}
+
+.form-control-modern:focus {
+  outline: none;
+  border-color: var(--phanda-green);
+  box-shadow: 0 0 0 3px rgba(4, 77, 40, 0.12);
+}
+
+.form-control-modern::placeholder {
+  color: var(--phanda-muted);
+}
+
+.btn-phanda:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 576px) {
+  .contact-form {
+    padding: 24px;
+  }
 }
 </style>

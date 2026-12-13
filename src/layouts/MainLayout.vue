@@ -9,6 +9,10 @@
     <!-- Sobre Nós -->
     <AboutUs />
 
+    <SectorsSection />
+
+    <PortfolioSection />
+
     <!-- Nossos Serviços -->
     <Service />
 
@@ -27,6 +31,8 @@ import Footer from "@/components/Footer.vue";
 import Header from "@/components/Header.vue";
 import MenuBar from "@/components/MenuBar.vue";
 import Service from "@/components/Service.vue";
+import PortfolioSection from "@/components/PortfolioSection.vue";
+import SectorsSection from "@/components/SectorsSection.vue";
 </script>
 
 <style scoped>
