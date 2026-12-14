@@ -129,7 +129,7 @@ const projetos = ref([
   {
     id: 3,
     sector: "industry",
-    estado: "piloto",
+    estado: "desenvolvimento",
     icone: "bi bi-gear-wide-connected",
     tituloKey: "portfolio.projects.industry.title",
     resumoKey: "portfolio.projects.industry.resumo",
