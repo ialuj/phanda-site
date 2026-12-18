@@ -144,11 +144,14 @@ const skills = [
   "Micronaut",
   "Angular",
   "Vue.js",
+  "React.js",
   "APIs RESTful",
   "Arquitetura de Microserviços",
   "Docker",
   "Google Cloud Platform",
   "Integração de Sistemas",
+  "Análise de Sistemas",
+  "Processos de Negócio",
 ];
 
 const team = [
