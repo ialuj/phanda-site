@@ -31,7 +31,7 @@
               <p>{{ $t("privacyPage.contactNote") }}</p>
               <p>
                 <strong>Email:</strong> contato@phandatechsolutions.com<br />
-                <strong>Telefone:</strong> +258 84 709 7334<br />
+                <strong>Telefone:</strong> +258 85 93 88 333<br />
                 <strong>Endereço:</strong> Cidade de Maputo, Bairro de Zimpeto,
                 Avenida de Moçambique, Número 565, R/C
               </p>

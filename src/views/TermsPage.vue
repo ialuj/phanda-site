@@ -28,7 +28,7 @@
               <p>{{ $t("termsPage.contactNote") }}</p>
               <p>
                 <strong>Email:</strong> contato@phandatechsolutions.com<br />
-                <strong>Telefone:</strong> +258 84 709 7334
+                <strong>Telefone:</strong> +258 85 93 88 333
               </p>
             </div>
           </div>

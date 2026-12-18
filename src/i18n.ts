@@ -309,7 +309,7 @@ const messages = {
       q5: "Oferecem suporte após a entrega?",
       a5: "Sim. Todos os projetos incluem um período de garantia e suporte. Temos também planos de manutenção contínua adaptados a cada cliente.",
       q6: "Como posso pedir um orçamento?",
-      a6: "Basta preencher o formulário de contacto no site, enviar email para contato{'@'}phandatechsolutions.com ou falar connosco pelo WhatsApp +258 84 709 7334. Respondemos em menos de 24 horas úteis.",
+      a6: "Basta preencher o formulário de contacto no site, enviar email para contato{'@'}phandatechsolutions.com ou falar connosco pelo WhatsApp +258 85 93 88 333. Respondemos em menos de 24 horas úteis.",
     },
 
     // ===== Política de Privacidade =====
@@ -696,7 +696,7 @@ const messages = {
       q5: "Do you offer post-delivery support?",
       a5: "Yes. All projects include a warranty and support period. We also have ongoing maintenance plans tailored to each client.",
       q6: "How can I request a quote?",
-      a6: "Simply fill in the contact form on the website, send an email to contato{'@'}phandatechsolutions.com or talk to us on WhatsApp +258 84 709 7334. We respond within 24 business hours.",
+      a6: "Simply fill in the contact form on the website, send an email to contato{'@'}phandatechsolutions.com or talk to us on WhatsApp +258 85 93 88 333. We respond within 24 business hours.",
     },
 
     // ===== Privacy Policy =====
@@ -1086,7 +1086,7 @@ const messages = {
       q5: "¿Ofrecen soporte después de la entrega?",
       a5: "Sí. Todos los proyectos incluyen un período de garantía y soporte. También tenemos planes de mantenimiento continuo adaptados a cada cliente.",
       q6: "¿Cómo puedo pedir un presupuesto?",
-      a6: "Basta con rellenar el formulario de contacto en el sitio, enviar un email a contato{'@'}phandatechsolutions.com o hablar con nosotros por WhatsApp +258 84 709 7334. Respondemos en menos de 24 horas hábiles.",
+      a6: "Basta con rellenar el formulario de contacto en el sitio, enviar un email a contato{'@'}phandatechsolutions.com o hablar con nosotros por WhatsApp +258 85 93 88 333. Respondemos en menos de 24 horas hábiles.",
     },
 
     // ===== Política de Privacidad =====
@@ -1477,7 +1477,7 @@ const messages = {
       q5: "Proposez-vous un support après la livraison ?",
       a5: "Oui. Tous les projets incluent une période de garantie et de support. Nous proposons également des plans de maintenance continue adaptés à chaque client.",
       q6: "Comment puis-je demander un devis ?",
-      a6: "Il suffit de remplir le formulaire de contact sur le site, d'envoyer un email à contato{'@'}phandatechsolutions.com ou de nous parler sur WhatsApp +258 84 709 7334. Nous répondons sous 24 heures ouvrables.",
+      a6: "Il suffit de remplir le formulaire de contact sur le site, d'envoyer un email à contato{'@'}phandatechsolutions.com ou de nous parler sur WhatsApp +258 85 93 88 333. Nous répondons sous 24 heures ouvrables.",
     },
 
     // ===== Politique de Confidentialité =====

@@ -83,7 +83,7 @@
             </li>
             <li>
               <i class="bi bi-telephone-fill"></i>
-              <a href="tel:+258847097334">+258 84 709 7334</a>
+              <a href="tel:+258847097334">+258 85 93 88 333</a>
             </li>
             <li>
               <i class="fab fa-whatsapp"></i>
@@ -92,7 +92,7 @@
                 target="_blank"
                 rel="noopener"
               >
-                +258 84 709 7334
+                +258 85 93 88 333
               </a>
             </li>
             <li>

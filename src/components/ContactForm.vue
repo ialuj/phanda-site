@@ -28,13 +28,13 @@
             <i class="bi bi-telephone-fill"></i>
             <h5>{{ $t("contactInfo.phoneTitle") }}</h5>
             <p>
-              <a href="tel:+258847097334">+258 84 709 7334</a><br />
+              <a href="tel:+258847097334">+258 85 93 88 333</a><br />
               <a
                 href="https://wa.me/258847097334?text=Ol%C3%A1%20Phanda%20Tech%20Solutions!"
                 target="_blank"
                 rel="noopener"
               >
-                WhatsApp: +258 84 709 7334
+                WhatsApp: +258 85 93 88 333
               </a>
             </p>
           </div>
