@@ -163,6 +163,7 @@ const messages = {
         piloto: "Piloto",
       },
       caseInPreparation: "Caso de estudo em preparação",
+      visitProduct: "Visitar produto",
       whyNoCasesTitle: "Estamos a fazer as coisas com rigor",
       whyNoCasesText:
         "Preferimos lançar casos de estudo quando os resultados forem reais e mensuráveis. Estamos a trabalhar lado a lado com organizações parceiras para garantir que cada solução entrega o impacto prometido. Em breve, este espaço será preenchido com histórias reais de transformação.",
@@ -550,6 +551,7 @@ const messages = {
         piloto: "Pilot",
       },
       caseInPreparation: "Case study in preparation",
+      visitProduct: "Visit product",
       whyNoCasesTitle: "We are doing things rigorously",
       whyNoCasesText:
         "We prefer to publish case studies when results are real and measurable. We are working side by side with partner organizations to ensure every solution delivers the promised impact. Soon, this space will be filled with real stories of transformation.",
@@ -940,6 +942,7 @@ const messages = {
         piloto: "Piloto",
       },
       caseInPreparation: "Caso de estudio en preparación",
+      visitProduct: "Visitar producto",
       whyNoCasesTitle: "Estamos haciendo las cosas con rigor",
       whyNoCasesText:
         "Preferimos publicar casos de estudio cuando los resultados sean reales y medibles. Estamos trabajando lado a lado con organizaciones socias para garantizar que cada solución entregue el impacto prometido. Pronto, este espacio se llenará con historias reales de transformación.",
@@ -1331,6 +1334,7 @@ const messages = {
         piloto: "Pilote",
       },
       caseInPreparation: "Étude de cas en préparation",
+      visitProduct: "Voir le produit",
       whyNoCasesTitle: "Nous faisons les choses avec rigueur",
       whyNoCasesText:
         "Nous préférons publier des études de cas lorsque les résultats sont réels et mesurables. Nous travaillons aux côtés d'organisations partenaires pour garantir que chaque solution délivre l'impact promis. Bientôt, cet espace sera rempli d'histoires réelles de transformation.",
