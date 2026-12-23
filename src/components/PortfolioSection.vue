@@ -56,7 +56,21 @@
               <h3 class="project-title">{{ $t(projeto.tituloKey) }}</h3>
               <p class="project-resumo">{{ $t(projeto.resumoKey) }}</p>
 
-              <div class="project-footer">
+              <!-- NOVO: link para o produto, se existir -->
+              <div v-if="projeto.link" class="project-link-wrapper">
+                <a
+                  :href="projeto.link"
+                  target="_blank"
+                  rel="noopener"
+                  class="project-link"
+                >
+                  {{ $t("portfolio.visitProduct") }}
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+
+              <!-- Estado: caso de estudo pendente (só se não houver link) -->
+              <div v-else class="project-footer">
                 <span class="case-pending">
                   <i class="bi bi-hourglass-split"></i>
                   {{ $t("portfolio.caseInPreparation") }}
@@ -121,10 +135,11 @@ const projetos = ref([
   {
     id: 2,
     sector: "education",
-    estado: "desenvolvimento",
+    estado: "producao", // ← NOVO: atualizado para "produção"
     icone: "bi bi-mortarboard-fill",
     tituloKey: "portfolio.projects.education.title",
     resumoKey: "portfolio.projects.education.resumo",
+    link: "https://phandaedu.phandatechsolutions.com", // ← NOVO: link para o PhandaEdu
   },
   {
     id: 3,
@@ -303,6 +318,33 @@ const projetosFiltrados = computed(() => {
   margin-bottom: 16px;
 }
 
+/* NOVO: link para o produto */
+.project-link-wrapper {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--phanda-green);
+  text-decoration: none;
+  transition: gap 0.2s ease, color 0.2s ease;
+}
+
+.project-link:hover {
+  gap: 10px;
+  color: var(--phanda-green-light);
+}
+
+.project-link i {
+  font-size: 0.8rem;
+}
+
+/* Estado: caso de estudo pendente */
 .project-footer {
   margin-top: auto;
 }
