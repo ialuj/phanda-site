@@ -126,11 +126,12 @@ const filters = ["all", "health", "education", "industry", "business"];
 const projetos = ref([
   {
     id: 1,
-    sector: "health",
-    estado: "desenvolvimento",
-    icone: "bi bi-heart-pulse-fill",
-    tituloKey: "portfolio.projects.health.title",
-    resumoKey: "portfolio.projects.health.resumo",
+    sector: "business",
+    estado: "producao",
+    icone: "bi bi-shield-check",
+    tituloKey: "portfolio.projects.risk.title",
+    resumoKey: "portfolio.projects.risk.resumo",
+    link: "https://phandarisco.phandatechsolutions.com",
   },
   {
     id: 2,
@@ -143,6 +144,14 @@ const projetos = ref([
   },
   {
     id: 3,
+    sector: "health",
+    estado: "desenvolvimento",
+    icone: "bi bi-heart-pulse-fill",
+    tituloKey: "portfolio.projects.health.title",
+    resumoKey: "portfolio.projects.health.resumo",
+  },
+  {
+    id: 4,
     sector: "industry",
     estado: "desenvolvimento",
     icone: "bi bi-gear-wide-connected",
@@ -150,21 +159,12 @@ const projetos = ref([
     resumoKey: "portfolio.projects.industry.resumo",
   },
   {
-    id: 4,
+    id: 5,
     sector: "business",
     estado: "desenvolvimento",
     icone: "bi bi-briefcase-fill",
     tituloKey: "portfolio.projects.business.title",
     resumoKey: "portfolio.projects.business.resumo",
-  },
-  {
-    id: 5,
-    sector: "business",
-    estado: "producao",
-    icone: "bi bi-shield-check",
-    tituloKey: "portfolio.projects.risk.title",
-    resumoKey: "portfolio.projects.risk.resumo",
-    link: "https://phandarisco.phandatechsolutions.com",
   },
 ]);
 
