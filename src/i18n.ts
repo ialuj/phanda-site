@@ -180,9 +180,9 @@ const messages = {
             "Plataforma em desenvolvimento para otimizar processos, reduzir custos operacionais e melhorar o atendimento aos beneficiários.",
         },
         education: {
-          title: "Plataforma integrada para instituições de ensino",
+          title: "PhandaEdu — Plataforma para instituições de ensino",
           resumo:
-            "Gestão académica, comunicação e acompanhamento de estudantes num só lugar — em fase de desenvolvimento com instituições parceiras.",
+            "Gestão académica, financeira, comunicação e acompanhamento de estudantes num só lugar, em produção para escolas em Moçambique.",
         },
         industry: {
           title: "Automação e monitorização industrial",
@@ -193,6 +193,11 @@ const messages = {
           title: "Infraestrutura de integração via APIs",
           resumo:
             "Camada técnica que permite integrar as soluções Phanda nos sistemas de outras organizações — fiável, segura e documentada.",
+        },
+        risk: {
+          title: "Phanda Risco — Avaliação de Risco Empresarial",
+          resumo:
+            "Plataforma em produção que diagnostica riscos empresariais com inteligência artificial e recomenda seguros adequados para negócios em Moçambique.",
         },
       },
     },
@@ -568,9 +573,9 @@ const messages = {
             "Platform under development to optimize processes, reduce operating costs and improve care for beneficiaries.",
         },
         education: {
-          title: "Integrated platform for educational institutions",
+          title: "PhandaEdu — Integrated platform for schools",
           resumo:
-            "Academic management, communication and student tracking in one place — under development with partner institutions.",
+            "Academic management, finances, communication and student tracking in one place — in production for schools in Mozambique.",
         },
         industry: {
           title: "Industrial automation and monitoring",
@@ -581,6 +586,11 @@ const messages = {
           title: "API integration infrastructure",
           resumo:
             "Technical layer that allows Phanda solutions to be integrated into other organizations' systems — reliable, secure and documented.",
+        },
+        risk: {
+          title: "Phanda Risco — Business Risk Assessment",
+          resumo:
+            "Production platform that diagnoses business risks with AI and recommends tailored insurance coverage for companies in Mozambique.",
         },
       },
     },
@@ -959,9 +969,9 @@ const messages = {
             "Plataforma en desarrollo para optimizar procesos, reducir costos operativos y mejorar la atención a los beneficiarios.",
         },
         education: {
-          title: "Plataforma integrada para instituciones educativas",
+          title: "PhandaEdu — Plataforma integrada para escuelas",
           resumo:
-            "Gestión académica, comunicación y seguimiento de estudiantes en un solo lugar — en fase de desarrollo con instituciones socias.",
+            "Gestión académica, financiera, comunicación y seguimiento de estudiantes en un solo lugar — en producción para escuelas en Mozambique.",
         },
         industry: {
           title: "Automatización y monitorización industrial",
@@ -972,6 +982,11 @@ const messages = {
           title: "Infraestructura de integración vía APIs",
           resumo:
             "Capa técnica que permite integrar las soluciones Phanda en los sistemas de otras organizaciones — fiable, segura y documentada.",
+        },
+        risk: {
+          title: "Phanda Risco — Evaluación de Riesgo Empresarial",
+          resumo:
+            "Plataforma en producción que diagnostica riesgos empresariales con inteligencia artificial y recomienda seguros adecuados para negocios en Mozambique.",
         },
       },
     },
@@ -1351,9 +1366,9 @@ const messages = {
             "Plateforme en développement pour optimiser les processus, réduire les coûts opérationnels et améliorer la prise en charge des bénéficiaires.",
         },
         education: {
-          title: "Plateforme intégrée pour les établissements d'enseignement",
+          title: "PhandaEdu — Plateforme intégrée pour les écoles",
           resumo:
-            "Gestion académique, communication et suivi des étudiants en un seul endroit — en développement avec des institutions partenaires.",
+            "Gestion académique, financière, communication et suivi des étudiants en un seul endroit — en production pour les écoles au Mozambique.",
         },
         industry: {
           title: "Automatisation et surveillance industrielles",
@@ -1364,6 +1379,11 @@ const messages = {
           title: "Infrastructure d'intégration via API",
           resumo:
             "Couche technique permettant d'intégrer les solutions Phanda dans les systèmes d'autres organisations — fiable, sécurisée et documentée.",
+        },
+        risk: {
+          title: "Phanda Risco — Évaluation des Risques d'Entreprise",
+          resumo:
+            "Plateforme en production qui diagnostique les risques d'entreprise grâce à l'IA et recommande des assurances adaptées aux entreprises au Mozambique.",
         },
       },
     },
@@ -1540,7 +1560,7 @@ const messages = {
       s1P1: "Ce site a pour objectif de présenter Phanda Tech Solutions, ses services et secteurs d'activité, et de faciliter le contact avec des clients et partenaires potentiels.",
       s1P2: "L'utilisation du site n'établit aucune relation contractuelle entre l'utilisateur et Phanda Tech Solutions, sauf accord exprès.",
       s2Title: "Propriété Intellectuelle",
-      s2P1: "Tous les contenus du site (textes, images, logos, design, code) sont la propriété de Phanda Tech Solutions ou de ses concédants et sont protégés par la législation applicable. La reproduction sans autorisation écrite préalable est interdite.",
+      s2P1: "Tous les contenus du site (textos, images, logos, design, code) sont la propriété de Phanda Tech Solutions ou de ses concédants et sont protégés par la législation applicable. La reproduction sans autorisation écrite préalable est interdite.",
       s3Title: "Utilisation Autorisée",
       s3P1: "L'utilisateur s'engage à utiliser le site de manière licite, en s'abstenant de toute action susceptible d'endommager, de surcharger ou de compromettre le fonctionnement du site ou la sécurité de tiers.",
       s4Title: "Limitation de Responsabilité",

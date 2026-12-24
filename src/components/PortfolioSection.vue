@@ -157,6 +157,15 @@ const projetos = ref([
     tituloKey: "portfolio.projects.business.title",
     resumoKey: "portfolio.projects.business.resumo",
   },
+  {
+    id: 5,
+    sector: "business",
+    estado: "producao",
+    icone: "bi bi-shield-check",
+    tituloKey: "portfolio.projects.risk.title",
+    resumoKey: "portfolio.projects.risk.resumo",
+    link: "https://phandarisco.phandatechsolutions.com",
+  },
 ]);
 
 const projetosFiltrados = computed(() => {
