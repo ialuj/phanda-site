@@ -265,7 +265,7 @@ const messages = {
         "Simplificar processos e ampliar o acesso a serviços essenciais através de tecnologia com impacto real.",
       visionTitle: "Visão",
       visionText:
-        "Ser referência em Moçambique na modernização digital de organizações nos sectores essenciais.",
+        "Ser referência na transformação de processos de negócio em sectores essenciais, com soluções que combinam estratégia, tecnologia e resultados concretos.",
       valuesTitle: "Valores",
       valuesText:
         "Fiabilidade, segurança, usabilidade e compromisso com resultados concretos para os nossos parceiros.",
@@ -663,7 +663,7 @@ const messages = {
         "To simplify processes and expand access to essential services through technology with real impact.",
       visionTitle: "Vision",
       visionText:
-        "To be a reference in Mozambique for the digital modernization of organizations in essential sectors.",
+        "To be a reference in transforming business processes in essential sectors, with solutions that combine strategy, technology and concrete results.",
       valuesTitle: "Values",
       valuesText:
         "Reliability, security, usability and commitment to concrete results for our partners.",
@@ -1064,7 +1064,7 @@ const messages = {
         "Simplificar procesos y ampliar el acceso a servicios esenciales mediante tecnología con impacto real.",
       visionTitle: "Visión",
       visionText:
-        "Ser referencia en Mozambique en la modernización digital de organizaciones en sectores esenciales.",
+        "Ser referencia en la transformación de procesos de negocio en sectores esenciales, con soluciones que combinan estrategia, tecnología y resultados concretos.",
       valuesTitle: "Valores",
       valuesText:
         "Fiabilidad, seguridad, usabilidad y compromiso con resultados concretos para nuestros socios.",
@@ -1466,7 +1466,7 @@ const messages = {
         "Simplifier les processus et élargir l'accès aux services essentiels grâce à une technologie à impact réel.",
       visionTitle: "Vision",
       visionText:
-        "Être une référence au Mozambique dans la modernisation numérique des organisations des secteurs essentiels.",
+        "Être une référence dans la transformation des processus métier des secteurs essentiels, avec des solutions qui allient stratégie, technologie et résultats concrets.",
       valuesTitle: "Valeurs",
       valuesText:
         "Fiabilité, sécurité, facilité d'utilisation et engagement envers des résultats concrets pour nos partenaires.",
