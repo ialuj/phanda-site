@@ -136,14 +136,23 @@ const projetos = ref([
   {
     id: 2,
     sector: "education",
-    estado: "producao", // ← NOVO: atualizado para "produção"
+    estado: "producao", //
     icone: "bi bi-mortarboard-fill",
     tituloKey: "portfolio.projects.education.title",
     resumoKey: "portfolio.projects.education.resumo",
-    link: "https://phandaedu.phandatechsolutions.com", // ← NOVO: link para o PhandaEdu
+    link: "https://phandaedu.phandatechsolutions.com",
   },
   {
     id: 3,
+    sector: "business",
+    estado: "producao",
+    icone: "bi bi-bar-chart-fill",
+    tituloKey: "portfolio.projects.data.title",
+    resumoKey: "portfolio.projects.data.resumo",
+    link: "https://dadosclaros.phandatechsolutions.com",
+  },
+  {
+    id: 4,
     sector: "health",
     estado: "desenvolvimento",
     icone: "bi bi-heart-pulse-fill",
@@ -151,7 +160,7 @@ const projetos = ref([
     resumoKey: "portfolio.projects.health.resumo",
   },
   {
-    id: 4,
+    id: 5,
     sector: "industry",
     estado: "desenvolvimento",
     icone: "bi bi-gear-wide-connected",
@@ -159,7 +168,7 @@ const projetos = ref([
     resumoKey: "portfolio.projects.industry.resumo",
   },
   {
-    id: 5,
+    id: 6,
     sector: "business",
     estado: "desenvolvimento",
     icone: "bi bi-briefcase-fill",

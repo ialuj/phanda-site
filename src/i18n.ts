@@ -199,6 +199,11 @@ const messages = {
           resumo:
             "Plataforma em produção que diagnostica riscos empresariais com inteligência artificial e recomenda seguros adequados para negócios em Moçambique.",
         },
+        data: {
+          title: "Dados Claros — Consulta inteligente para Empresas",
+          resumo:
+            "Plataforma em produção que transforma os dados da sua empresa em informação acessível e estratégica — consulte, explore e obtenha insights em linguagem natural, com IA.",
+        },
       },
     },
 
@@ -591,6 +596,11 @@ const messages = {
           title: "Phanda Risco — Business Risk Assessment",
           resumo:
             "Production platform that diagnoses business risks with AI and recommends tailored insurance coverage for companies in Mozambique.",
+        },
+        data: {
+          title: "Dados Claros — Smart query for Businesses",
+          resumo:
+            "Production platform that turns your company's data into accessible, strategic information — query, explore and get insights in natural language, with AI.",
         },
       },
     },
@@ -988,6 +998,11 @@ const messages = {
           resumo:
             "Plataforma en producción que diagnostica riesgos empresariales con inteligencia artificial y recomienda seguros adecuados para negocios en Mozambique.",
         },
+        data: {
+          title: "Dados Claros — Consulta inteligente para Empresas",
+          resumo:
+            "Plataforma en producción que transforma los datos de su empresa en información accesible y estratégica — consulte, explore y obtenga insights en lenguaje natural, con IA.",
+        },
       },
     },
 
@@ -1384,6 +1399,11 @@ const messages = {
           title: "Phanda Risco — Évaluation des Risques d'Entreprise",
           resumo:
             "Plateforme en production qui diagnostique les risques d'entreprise grâce à l'IA et recommande des assurances adaptées aux entreprises au Mozambique.",
+        },
+        data: {
+          title: "Dados Claros — Requête intelligente pour les Entreprises",
+          resumo:
+            "Plateforme en production qui transforme les données de votre entreprise en informations accessibles et stratégiques — consultez, explorez et obtenez des insights en langage naturel, avec l'IA.",
         },
       },
     },
