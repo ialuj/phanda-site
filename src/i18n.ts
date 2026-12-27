@@ -259,7 +259,7 @@ const messages = {
       eyebrow: "Sobre Nós",
       title: "Quem somos",
       subtitle:
-        "Uma equipa moçambicana focada em modernizar os sectores essenciais com tecnologia fiável, segura e usável.",
+        "Uma equipa focada em melhorar os processos de negócio dos sectores essenciais da sua empresa, com tecnologia fiável, segura e usável.",
       missionTitle: "Missão",
       missionText:
         "Simplificar processos e ampliar o acesso a serviços essenciais através de tecnologia com impacto real.",
@@ -657,7 +657,7 @@ const messages = {
       eyebrow: "About Us",
       title: "Who we are",
       subtitle:
-        "A Mozambican team focused on modernizing essential sectors with reliable, secure and usable technology.",
+        "A team focused on improving the business processes of essential sectors in your company, with reliable, secure and usable technology.",
       missionTitle: "Mission",
       missionText:
         "To simplify processes and expand access to essential services through technology with real impact.",
@@ -1058,7 +1058,7 @@ const messages = {
       eyebrow: "Sobre Nosotros",
       title: "Quiénes somos",
       subtitle:
-        "Un equipo mozambiqueño enfocado en modernizar los sectores esenciales con tecnología fiable, segura y usable.",
+        "Un equipo enfocado en mejorar los procesos de negocio de los sectores esenciales de su empresa, con tecnología fiable, segura y usable.",
       missionTitle: "Misión",
       missionText:
         "Simplificar procesos y ampliar el acceso a servicios esenciales mediante tecnología con impacto real.",
@@ -1460,7 +1460,7 @@ const messages = {
       eyebrow: "À Propos",
       title: "Qui sommes-nous",
       subtitle:
-        "Une équipe mozambicaine axée sur la modernisation des secteurs essentiels avec une technologie fiable, sécurisée et facile à utiliser.",
+        "Une équipe axée sur l'amélioration des processus métier des secteurs essentiels de votre entreprise, avec une technologie fiable, sécurisée et facile à utiliser.",
       missionTitle: "Mission",
       missionText:
         "Simplifier les processus et élargir l'accès aux services essentiels grâce à une technologie à impact réel.",
