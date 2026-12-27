@@ -197,12 +197,12 @@ const messages = {
         risk: {
           title: "Phanda Risco — Avaliação de Risco Empresarial",
           resumo:
-            "Plataforma em produção que diagnostica riscos empresariais com inteligência artificial e recomenda seguros adequados para negócios em Moçambique.",
+            "Diagnosticamos os riscos empresariais com inteligência artificial e recomenda seguros adequados para negócios em Moçambique.",
         },
         data: {
           title: "Dados Claros — Consulta inteligente para Empresas",
           resumo:
-            "Plataforma em produção que transforma os dados da sua empresa em informação acessível e estratégica — consulte, explore e obtenha insights em linguagem natural, com IA.",
+            "Transformamos os dados da sua empresa em informação acessível e estratégica — consulte, explore e obtenha insights em linguagem natural, com IA.",
         },
       },
     },
@@ -593,14 +593,14 @@ const messages = {
             "Technical layer that allows Phanda solutions to be integrated into other organizations' systems — reliable, secure and documented.",
         },
         risk: {
-          title: "Phanda Risco — Business Risk Assessment",
+          title: "Phanda Risk — Business Risk Assessment",
           resumo:
-            "Production platform that diagnoses business risks with AI and recommends tailored insurance coverage for companies in Mozambique.",
+            "We diagnose business risks with artificial intelligence and recommend suitable insurance for businesses in Mozambique.",
         },
         data: {
-          title: "Dados Claros — Smart query for Businesses",
+          title: "Dados Claros — Smart Query for Businesses",
           resumo:
-            "Production platform that turns your company's data into accessible, strategic information — query, explore and get insights in natural language, with AI.",
+            "We turn your company's data into accessible, strategic information — query, explore and get insights in natural language, with AI.",
         },
       },
     },
@@ -994,14 +994,14 @@ const messages = {
             "Capa técnica que permite integrar las soluciones Phanda en los sistemas de otras organizaciones — fiable, segura y documentada.",
         },
         risk: {
-          title: "Phanda Risco — Evaluación de Riesgo Empresarial",
+          title: "Phanda Riesgo — Evaluación de Riesgo Empresarial",
           resumo:
-            "Plataforma en producción que diagnostica riesgos empresariales con inteligencia artificial y recomienda seguros adecuados para negocios en Mozambique.",
+            "Diagnosticamos los riesgos empresariales con inteligencia artificial y recomendamos seguros adecuados para negocios en Mozambique.",
         },
         data: {
           title: "Dados Claros — Consulta inteligente para Empresas",
           resumo:
-            "Plataforma en producción que transforma los datos de su empresa en información accesible y estratégica — consulte, explore y obtenga insights en lenguaje natural, con IA.",
+            "Transformamos los datos de su empresa en información accesible y estratégica — consulte, explore y obtenga insights en lenguaje natural, con IA.",
         },
       },
     },
@@ -1396,14 +1396,14 @@ const messages = {
             "Couche technique permettant d'intégrer les solutions Phanda dans les systèmes d'autres organisations — fiable, sécurisée et documentée.",
         },
         risk: {
-          title: "Phanda Risco — Évaluation des Risques d'Entreprise",
+          title: "Phanda Risque — Évaluation des Risques d'Entreprise",
           resumo:
-            "Plateforme en production qui diagnostique les risques d'entreprise grâce à l'IA et recommande des assurances adaptées aux entreprises au Mozambique.",
+            "Nous diagnostiquons les risques d'entreprise avec l'intelligence artificielle et recommandons des assurances adaptées aux entreprises au Mozambique.",
         },
         data: {
           title: "Dados Claros — Requête intelligente pour les Entreprises",
           resumo:
-            "Plateforme en production qui transforme les données de votre entreprise en informations accessibles et stratégiques — consultez, explorez et obtenez des insights en langage naturel, avec l'IA.",
+            "Nous transformons les données de votre entreprise en informations accessibles et stratégiques — consultez, explorez et obtenez des insights en langage naturel, avec l'IA.",
         },
       },
     },
